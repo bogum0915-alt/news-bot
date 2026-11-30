@@ -1,5 +1,23 @@
 [
  {
+  "ts": "2026-11-30 20:54",
+  "tag": "기타",
+  "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
+  "source": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQkRmRi1weWZOek9xT3ZrZHBjM1ZuZUo1SWl2OFNVcFZEcDFxalFMdlZEQVdSNWFYdXpKRlFWSG40T25CTWpjMHRqYW5WWFg0bkFDVEpHNjZsZnRDY3FIWElIZzJDVWhZNUZQaV91cDBTSUlWRzM4MGNuYWI5U2lMVmhiVEN6ekx2MkNxTC0xS2o5dVNpQ01FZ21aemhtQklGZGfSAacBQVVfeXFMUDFnM2pzWGw2UjBzdGVfQTZzNUdrb2VkNWVsS1d6SXZHeVkyc0F6SWVTVTRUckJlTldoaDFsUERCRmlKSFdubTZ1UUx6TzZNRmpnMnZpckp6MFBVVnF3SDAxSzhVYjNZT3UyV2lYMmhPa0MyekRuaXlKM1VSR0E2QTdRMjF6aVFiX0ttaWxzdWtySkZxRTRteUpER2MwNXcwTVR2ZzYtNWc?oc=5",
+  "summary": "AI 반도체 강세에도 엔비디아 CEO 발언에 주목해야 함.\nAI 관련주 흐름에 영향을 줄 수 있음.",
+  "importance": 4
+ },
+ {
+  "ts": "2026-11-30 20:00",
+  "tag": "규제",
+  "title": "Nvidia’s Jensen Huang heads to Washington facing tough questions",
+  "source": "Financial Times",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeVl0SnJpdkxWcTFqSW40Yzlya3hrRFJnTFE2S0l0Rm9tdG01bDZwWmcyUUVrRjRQbU9aV1NJSlJSTHBYZEM4ZEVDQ2hPSW9jQ0JCTVJPV0s4VkJTTTM1cFhPdWlndFhhUWMzV0hheHdwU2tDUTZObm90dnhsZ3BlNXZ4Zmk?oc=5",
+  "summary": "엔비디아 젠슨 황 CEO가 워싱턴 방문 예정.\n미국 정부의 AI 칩 수출 통제 관련 논의.\n규제 관련 주요 사안으로 투자 판단 유의미함.",
+  "importance": 4
+ },
+ {
   "ts": "2026-11-28 03:53",
   "tag": "기타",
   "title": "Will be topping off Nvidia position if there is another selloff, says Laffer Tengler's Nancy Tengler",
@@ -699,24 +717,6 @@
   "source": "Wccftech",
   "url": "https://wccftech.com/nvidia-contributes-vera-rubin-platform-rack-tray-designs-to-ocp/",
   "summary": "NVIDIA가 AI 공장 발전을 위해\nVera Rubin 플랫폼을 OCP에 기여함.\n파트너들에게 플랫폼 공개 확대함.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-10 08:18",
-  "tag": "규제",
-  "title": "Super Micro contractor pleads guilty in scheme to divert AI servers with Nvidia chips to China",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd1RmaEFMYlkxNEZMMFBaYmd6dlMxMkpXSW9rTDA2TVMxeHBDOFlJVjZPOE4zOWhCRUx5ZUVxcTdBQnhHd2c5TzJzQ25SQ2Y4SnhBb1I2M01Ndmh5V2NNMFFHODhlSHZVUHBCeUYzdUxDVFc5dlc1cFhYWkVFVVRjdWlEeExfbmJCZWhZLWJyMmFhM0l1TVJhd3RyamJoU1d5WFA1Z2NQSEw3bWtBc1h5SVhINEVMRmFRenVYRi12QkhaRlhJYWI0RHJGU1M?oc=5",
-  "summary": "AI 서버를 중국으로 불법 유출한 혐의로 Super Micro 협력업체 관계자가 유죄 인정했음.\n이들은 Nvidia 칩이 탑재된 AI 서버를 빼돌려 중국으로 보낸 것으로 알려짐.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-10 06:25",
-  "tag": "제품",
-  "title": "NVIDIA’s Vera CPU Brings 2,000 Sandboxes Online Faster Than AMD’s EPYC “Zen 5” Can Boot Just 1,000 In Agentic AI",
-  "source": "Wccftech",
-  "url": "https://wccftech.com/nvidia-vera-cpu-brings-2000-sandboxes-online-faster-than-amd-epyc-zen-5-agentic-ai/",
-  "summary": "NVIDIA Vera CPU, Agentic AI 워크로드에서\nAMD EPYC Zen 5 대비 월등한 성능 입증.\n2,000개 샌드박스 온라인, EPYC의 2배 속도.",
   "importance": 4
  }
 ]
