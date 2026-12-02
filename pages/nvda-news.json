@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-03 01:01",
+  "tag": "기타",
+  "title": "Jensen Huang speaks at Nvidia's GTC conference after Capitol Hill visit",
+  "source": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUm04UU1aMzNXYWdUN1FzV3pEc2VRV1I3QllTZTlRT3NDNEt3c19xOVdGSmlON1BhaWNkSnhjdlNlSjVxM1pFSERBazdRN0dNSzJ0bVJKRk1UUGs3cndMc2ZkV3lLNVF0dll6aXVfWDJqeXJIWi05eWdheDN4WloxLTdDaHQ3LUUzTkh2bHJuMVQ0aHBwbzNQYkwtS253X1BydGJLSGlUcVlCYmFsTllZeFVMbw?oc=5",
+  "summary": "엔비디아 CEO 젠슨 황이 의회 방문 후 GTC 컨퍼런스에서 발언했음.\nAI 칩 선두 주자로서 향후 기술 및 시장 전략 관련 주요 발언이 예상됨.",
+  "importance": 4
+ },
+ {
   "ts": "2026-11-30 20:54",
   "tag": "기타",
   "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
@@ -708,15 +717,6 @@
   "source": "Wccftech",
   "url": "https://wccftech.com/nvidia-cisco-cram-4x-bandwidth-density-into-osfp-sized-module-pushing-ai-fabrics-to-12-8-tbps/",
   "summary": "NVIDIA와 Cisco가 협력하여 OSFP-S 폼팩터에 4배의 대역폭 밀도를 구현하는 USFP 기술을 개발했음.\n이를 통해 AI 패브릭은 최대 12.8Tb/s의 속도를 지원하게 됨.\nAI 공장 성장에 따라 고도화된 패브릭 및 네트워킹 솔루션 수요 증가에 대응하는 기술임.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-13 00:00",
-  "tag": "제품",
-  "title": "NVIDIA Hands Its Vera Rubin Rack Designs To OCP, Stripping Compute Trays Of Every Cable, Hose, And Fan",
-  "source": "Wccftech",
-  "url": "https://wccftech.com/nvidia-contributes-vera-rubin-platform-rack-tray-designs-to-ocp/",
-  "summary": "NVIDIA가 AI 공장 발전을 위해\nVera Rubin 플랫폼을 OCP에 기여함.\n파트너들에게 플랫폼 공개 확대함.",
   "importance": 4
  }
 ]
