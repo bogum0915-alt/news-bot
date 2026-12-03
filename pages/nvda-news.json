@@ -1,5 +1,68 @@
 [
  {
+  "ts": "2026-12-04 03:10",
+  "tag": "규제",
+  "title": "Nvidia CEO Jensen Huang testifies on affairs, China chip diversion: Live updates",
+  "source": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1dXX1JOODBhalRSRks0VlJhWnNzWS1tQ2RTc1NMVGRPR1UtOFB4WVp2QmU5M0FNcDNpTXdUcm9KTVVYakZLOE9LMjdTOXlHWkFvVE1kSFc2YkNjb1BRY1dyZXhBVjFZd09PZWctdW1CRWl3UzdYdldaeG9wWk9abXg4NGNScUhZa2lZ0gGQAUFVX3lxTFBPVGM5Vm5zVUpMbC1tS2E1dDRHbVV4QndGem1fZWUzSVd6bnNWVTN1YUhicWJHazdHMDk4UHQ2ajM1eERkdFpGeDUxUVc0dmFOQm91WjRyUzJxYm9CbXV4N2hpTlpOWmI3MUNCMkVhYlF3aUNteHRMQnZHSjRrUk1oY3dvRkY5d2xqSnZrRV8zeg?oc=5",
+  "summary": "Nvidia CEO Jensen Huang이 의회 증언에 나섰음.\n중국 칩 우회 수출 규제 관련 내용에 대한 증언이었음.",
+  "importance": 4
+ },
+ {
+  "ts": "2026-12-04 03:02",
+  "tag": "수주",
+  "title": "China’s DeepSeek Doubles Down On Domestic AI Hardware With Massive 160,000 Huawei Ascend Chip Cluster For Gigawatt Computing Center, Leaving NVIDIA In The Dust",
+  "source": "Wccftech",
+  "url": "https://wccftech.com/deepseek-160000-huawei-ascend-chip-cluster-gigawatt-computing-center/",
+  "summary": "중국 AI 스타트업 DeepSeek가\n화웨이 Ascend 칩 16만 개 이상으로\n기가와트급 컴퓨팅 센터 구축 계획임.",
+  "importance": 5
+ },
+ {
+  "ts": "2026-12-04 02:33",
+  "tag": "규제",
+  "title": "Nvidia’s Huang Faces Angry Senate Focused on Chip Diversion",
+  "source": "Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEs5aTFtbUhENWpkUVdoU25wNUlkSUsxbW9Oell0OVpmRWI1QnVPdEptaUM0ak1TRWh3Zzc5V0d6VVhJN212MHAxMVZmcE1ZYS1mUjFuclRBQnJBaE1qTk5ZWVJtSlh0N0FLZDVDN1NRZDEwS3ZQU1pnWTVjT0FpTW5YOS0wNXJNRnc4b3BmV01nM3ZhdXNhS2JiSkxmUWhVWDctbTZIeV9pMm5LNGFudko2bVE?oc=5",
+  "summary": "Nvidia CEO 젠슨 황이 미국 상원에서 칩 우회 문제로 비판받았음.\n상원의원들은 AI 칩이 특정 국가로 흘러 들어가는 것을 막으려 함.",
+  "importance": 4
+ },
+ {
+  "ts": "2026-12-04 02:20",
+  "tag": "기타",
+  "title": "Chips lift Nasdaq in choppy trade, Nvidia CEO Huang's testimony in focus",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
+  "summary": "AI 칩 선두 주자인 엔비디아 CEO 젠슨 황의 증언에 시장의 관심이 쏠리고 있음.\n이 소식은 나스닥 지수 상승을 견인하는 요인 중 하나로 작용했음.",
+  "importance": 4
+ },
+ {
+  "ts": "2026-12-04 01:46",
+  "tag": "기타",
+  "title": "Nvidia CEO Jensen Huang: 'Our corporate board is serious about succession planning'",
+  "source": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMk1YajhWWU9maEhXczVRMTE1TndHZnUtaVN0bzNTemRuNG5YT3ZtTkllamxVNjNfc3BtaWJ1MzNHZGU5c1NyWDZ1NGRmZVNLQVZtZkVNS0JCX3pha2tKVzMwYWFTeWcyY08xcU5yTnBwUXJsTlFmeEZNM0dwXzA5cEpTNnBYY3FSTGtObHczc2VlWEJCYVJlV2ZjQ2hpSG5yblNabVBKemNhcHNlZDJoWTI1aVF4N2ltRTBzcTZjX0s?oc=5",
+  "summary": "Nvidia CEO Jensen Huang이\n후계자 계획에 대해 진지하다고\n언급했음.",
+  "importance": 4
+ },
+ {
+  "ts": "2026-12-04 01:46",
+  "tag": "규제",
+  "title": "Elizabeth Warren Says It’s Time To Break Up NVIDIA If It Thinks It Has Become “Too Big,” As Jensen Huang Says He Believes Megaspeed Did Not Divert GPUs To China",
+  "source": "Wccftech",
+  "url": "https://wccftech.com/elizabeth-warren-says-its-time-to-break-up-nvidia-if-it-thinks-it-has-become-too-big-as-jensen-huang-says-he-believes-megaspeed-did-not-divert-gpus-to-china/",
+  "summary": "엘리자베스 워렌 상원의원이 엔비디아가 \"너무 커지면\" 분할해야 한다고 발언했음.\n젠슨 황 CEO는 미국 상원 청문회에서 중국으로의 GPU 전환 가능성에 대해 답변했음.",
+  "importance": 4
+ },
+ {
+  "ts": "2026-12-04 01:40",
+  "tag": "규제",
+  "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+  "source": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+  "summary": "엔비디아가 중국으로의 칩 밀수 우려로 인해\n말레이시아 데이터센터 업체 메가스피드에\nAI 칩 공급을 중단한다고 CEO가 밝혔음.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-03 01:01",
   "tag": "기타",
   "title": "Jensen Huang speaks at Nvidia's GTC conference after Capitol Hill visit",
@@ -654,69 +717,6 @@
   "source": "Reuters",
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLVd3RU5QdzNwZHd0cUNCbUQxM3B6M2JOTXZZbEE4b3Y4czkxSjBuNklIRXU2S1VyRld6WTlRQUdlZkN3TGNRcng5cjR6ZEViNXNqcHh2RnlRU2hWVXRPUVFjVXRvd2FaaTVkd002aUk4WHlEQ2wxTGk3alF5S0FUTGNMUXF2dV9QUjk4eThjcWVPaVBLYzc2c0NUaUN4UUVMcVZTSERiMDE5VXp0NDdoVFpuS2E0TGZoUnBrRTExcnZDRlJia1VNcU40SUxQcE1y?oc=5",
   "summary": "삼성전자가 엔비디아 차세대 메모리 칩 생산에 TSMC 기술을 사용할 것이라는 보도가 나왔음.\n이는 AI 칩 제조 공정 및 밸류체인 내 협력 관계에 대한 중요한 시사점을 줌.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-16 22:45",
-  "tag": "제품",
-  "title": "ASUS ProArt P16 “RTX Spark” Laptop Review – NVIDIA’s First Full PC Platform Brings Powerful AI & Gaming Capabilities",
-  "source": "Wccftech",
-  "url": "https://wccftech.com/review/asus-proart-p16-rtx-spark-laptop-review-nvidias-first-full-pc-platform/",
-  "summary": "NVIDIA의 새로운 PC 플랫폼 'RTX Spark'가 출시됐음.\nWindows on Arm 기반으로 AI 및 게이밍 성능을 강화했음.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-16 00:29",
-  "tag": "수주",
-  "title": "KeyBanc Says Intel Has Won Contracts From Broadcom, Google, Apple, AMD, Microsoft, And NVIDIA, While Amazon, Anthropic, And SpaceX’s Terafab Continue To Evaluate Its 14A And 18A-P Processes",
-  "source": "Wccftech",
-  "url": "https://wccftech.com/keybanc-says-intel-has-won-contracts-from-broadcom-google-apple-amd-microsoft-and-nvidia-while-amazon-anthropic-and-spacexs-terafab-continue-to-evaluate-its-14a-and-18a-p-processes/",
-  "summary": "KeyBanc, 인텔 파운드리 사업 긍정적 전망 발표했음.\nBroadcom, Google, Apple 등 AI/하이퍼스케일러 대규모 수주 기대됨.\n주요 공정은 14A, 일부 18A-P 공정 계약도 포함됐음.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-16 00:00",
-  "tag": "제품",
-  "title": "NVIDIA Announces The 120B Nemotron 3.5 Super VL Model For AI Agents And 2 Tiny 4 GB And 24 GB Edge Models Under The Nemotron 3.5 Bolt Umbrella",
-  "source": "Wccftech",
-  "url": "https://wccftech.com/nvidia-announces-the-120b-nemotron-3-5-super-vl-model-for-ai-agents-and-2-tiny-4-gb-and-24-gb-edge-models-under-the-nemotron-3-5-bolt-umbrella/",
-  "summary": "NVIDIA, 120B 파라미터 Nemotron 3.5 Super VL 및 엣지 모델 2종 발표했음.\nHugging Face 인수 협상 중인 상황에서 오픈 가중치 모델 강화 움직임.\nAI 에이전트 및 로컬 워크로드 최적화 지원 모델임.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-15 20:12",
-  "tag": "기타",
-  "title": "Nvidia must work with Chinese AI companies on safety, Jensen Huang tells CNBC",
-  "source": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEYjc4dkowbWxWTnNOYUdjTVk1Sml3aXVyZGpmak1uZ0p6RkpaNTRPWThSWldLa2pGc0kwVS15WHFzVnJUU1dia3cwbTBPVktDUmVhak5Lak8yUi10V0syRFl1c0NvbXBMejR2amJzX0ZSdzDSAXhBVV95cUxQZUVwekQ3WExVS3ZTeXIxWEZ5OW9iTnpwbzUxMWVhSWMydTJoNTBoT2V4ZVk1bm50Rl93dklWRnU4NnR6aDZBS01LZ2NJUzVYWHkzejFJUVR0cnFPamxXRHJxSUNDVHFtaWdwYVFqQ21HMXg4ZVVId1k?oc=5",
-  "summary": "Nvidia CEO Jensen Huang은 중국 AI 기업들과 안전 문제에 대해 협력해야 한다고 CNBC에 밝혔음.\n이는 미중 기술 갈등 속에서 Nvidia의 중국 시장 전략 변화 가능성을 시사함.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-15 19:50",
-  "tag": "제품",
-  "title": "NVIDIA Rubin GPUs Expected To Stick With 12-Hi HBM4 Despite Reports Of An 8-Hi Shift, As HBM Prices Could Surge 121% In 2027",
-  "source": "Wccftech",
-  "url": "https://wccftech.com/nvidia-rubin-gpus-expected-to-stick-with-12-hi-hbm4-despite-reports-of-an-8-hi-shift-as-hbm-prices-could-surge-121-in-2027/",
-  "summary": "NVIDIA의 차세대 Rubin GPU는 12단 HBM4를 주로 탑재할 것으로 예상됨.\n8단 HBM4 전환 가능성 보도는 사실이 아닐 가능성이 높음.\n메모리 부족으로 2027년 HBM 가격 급등 가능성도 제기됐음.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-14 01:57",
-  "tag": "수주",
-  "title": "TSMC Could Hit Its 2027 2nm Capacity Goals A Year Early As NVIDIA, AMD And Apple Pile On Orders For Latest Chipmaking Tech",
-  "source": "Wccftech",
-  "url": "https://wccftech.com/tsmc-could-hit-its-2027-2nm-capacity-goals-a-year-early-as-nvidia-amd-and-apple-pile-on-orders-for-latest-chipmaking-tech/",
-  "summary": "TSMC, 2nm 공정 캐파 목표 조기 달성 전망.\nNVIDIA, AMD 등 주요 고객사 주문 증가 덕분.\n2027년 목표를 1년 앞당길 가능성.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-13 00:00",
-  "tag": "제품",
-  "title": "NVIDIA And Cisco Cram 4x OSFP’s Bandwidth Density Into An OSFP-Sized Module, Pushing AI Fabrics To 12.8 Tb/s With USFP",
-  "source": "Wccftech",
-  "url": "https://wccftech.com/nvidia-cisco-cram-4x-bandwidth-density-into-osfp-sized-module-pushing-ai-fabrics-to-12-8-tbps/",
-  "summary": "NVIDIA와 Cisco가 협력하여 OSFP-S 폼팩터에 4배의 대역폭 밀도를 구현하는 USFP 기술을 개발했음.\n이를 통해 AI 패브릭은 최대 12.8Tb/s의 속도를 지원하게 됨.\nAI 공장 성장에 따라 고도화된 패브릭 및 네트워킹 솔루션 수요 증가에 대응하는 기술임.",
   "importance": 4
  }
 ]
