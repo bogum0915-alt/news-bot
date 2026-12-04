@@ -1,5 +1,23 @@
 [
  {
+  "ts": "2026-12-05 02:51",
+  "tag": "규제",
+  "title": "Nvidia Stock Faces New Test as Washington Scrutiny Deepens",
+  "source": "WSJ",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa0tXdzhNdWdqcFFiTGk1YndjZTlGZ3JNZ2JJZzdqZUNraVpmbWl1ZkVpR3g0T3NnVl9FdzE2YVA5c2MwOThLdkI3cTJYZjhfa1A5S1RTMjFtRVdGOVlKYnlMa21XNnhVQ3Fna3ZDV2NaakNEdXNRN3hjcVV0U2ZTaG1WakNZTnJWek0yblB2SXg4OHN5Wk1qc0NRYzN6ZkpoaThPbml3NkgwNFozemNWRVZXQlRsTzBUNWtsVzBn?oc=5",
+  "summary": "미국 정부의 Nvidia에 대한 규제 강화 움직임이 심화되고 있음.\n이는 Nvidia 주가에 새로운 시험대가 될 전망임.",
+  "importance": 4
+ },
+ {
+  "ts": "2026-12-05 02:10",
+  "tag": "실적",
+  "title": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?",
+  "source": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xd21UbVh2c1MtY3dnNmtiM3M1ZjA3QnR6WF9ZeXlfaDQwcVUwSFZOMENaTDE5MzZERXpaNVpFdm0yVXNTNFhaVlhDZHBzeXVJWjR6YWtLQ0hMaGxZUFFNNDhKTENMRFYyVmNmTWdfOUhJQXpBRVg3TTdaMEhFUQ?oc=5",
+  "summary": "Nvidia, Micron, Broadcom 등 AI 관련 기업들이 S&P 500 기업 이익을 견인하고 있음.\n이들 기업의 실적이 전체 시장 수익에 큰 영향을 미치고 있음.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-04 03:10",
   "tag": "규제",
   "title": "Nvidia CEO Jensen Huang testifies on affairs, China chip diversion: Live updates",
@@ -699,24 +717,6 @@
   "source": "Reuters",
   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUGVNVWtyU1BHU0pGZFJTZk9RV3NHOXBoSHVqaHVEeXN1TEJveTNIVzQ4eGkxZ2RWbER1clItSk16ODNaVnBFbWhKamR1RURGdG90X3F0ZEF2bko3SW5mUGxjZzBKVm50UFI5eUp2ampsV08ySWlMUEZyQmRUd1M1NF91UGJoZWxiVmR5NGRCMmNNM0V2R3pLMVhBT05EbmRjY0dxMXlSNklIVE9xeG5DQWNPcjVXY1ZBRTBrVU9RMTNPaVJOUHpjS2RrZ3huLXlZa2c?oc=5",
   "summary": "아마존이 자체 AI 칩을 인기 코딩 언어와 호환되도록 만들었다고 밝힘.\n이는 엔비디아에 대한 도전으로 해석될 수 있음.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-19 13:55",
-  "tag": "수주",
-  "title": "Nvidia Tells Suppliers to Tap TSMC Process for Next-Generation Memory Chips",
-  "source": "The Information",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcENpWHJUV2Z2SS1SbWYwbWVuaWZsMzc2NVBqMkpBbjViZ1dNaklBY1JMRXVjS2VoNzZ5LUVGZkM1aktLV3ZHb2pxQ3pyTnYzYXpSaERMZzFaN0U0dHBrQkYxUWNKWDZwejBuMEJsTW55R2Z1d0JMejNmdUNnSklBMDBKS0lpN3d4SWg0VHJDZWFhZG5EVVR3dlJyaXNnZDBCR0NIQjJUWTluMnc1U1E?oc=5",
-  "summary": "Nvidia가 차세대 메모리 칩 생산을 위해 TSMC 공정 사용을 공급업체에 요청했음.\n이는 HBM 등 고성능 메모리 칩 생산 능력을 확보하려는 움직임임.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-18 21:09",
-  "tag": "수주",
-  "title": "Samsung to use TSMC technology for Nvidia's next-generation memory chips, Seoul newspaper reports",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLVd3RU5QdzNwZHd0cUNCbUQxM3B6M2JOTXZZbEE4b3Y4czkxSjBuNklIRXU2S1VyRld6WTlRQUdlZkN3TGNRcng5cjR6ZEViNXNqcHh2RnlRU2hWVXRPUVFjVXRvd2FaaTVkd002aUk4WHlEQ2wxTGk3alF5S0FUTGNMUXF2dV9QUjk4eThjcWVPaVBLYzc2c0NUaUN4UUVMcVZTSERiMDE5VXp0NDdoVFpuS2E0TGZoUnBrRTExcnZDRlJia1VNcU40SUxQcE1y?oc=5",
-  "summary": "삼성전자가 엔비디아 차세대 메모리 칩 생산에 TSMC 기술을 사용할 것이라는 보도가 나왔음.\n이는 AI 칩 제조 공정 및 밸류체인 내 협력 관계에 대한 중요한 시사점을 줌.",
   "importance": 4
  }
 ]
