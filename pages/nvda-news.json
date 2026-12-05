@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-06 07:28",
+  "tag": "기타",
+  "title": "Elon Musk Puts Out Urgent Call For Online NVIDIA GB300 Clusters, Says SpaceX “Desperately” Seeks Compute For Grok Inference So Colossus 2 Can Focus Entirely On Training",
+  "source": "Wccftech",
+  "url": "https://wccftech.com/elon-musk-urgent-call-online-nvidia-gb300-clusters-grok-inference-colossus-2/",
+  "summary": "일론 머스크가 NVIDIA GB300 클러스터 긴급 확보 요청했음.\nSpaceX가 Grok 추론 위한 컴퓨팅 파워에 \"필사적\"이라고 언급했음.\nColossus 2 슈퍼컴퓨터는 훈련에만 집중시키길 원함.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-05 17:59",
   "tag": "제품",
   "title": "Huawei AI Accelerator Roadmap Highlights Ascend 960DT & Ascend 980, Starting In Q1 2027; Up To 384GB Memory, 38.4TB/s Bandwidth To Outpace NVIDIA Rubin",
@@ -708,15 +717,6 @@
   "source": "Tom's Hardware",
   "url": "https://www.tomshardware.com/pc-components/gpus/chinas-tech-giants-drop-usd35-billion-on-export-compliant-nvidia-rtx-pro-5500-workstation-gpu-orders-to-power-ai-ambitions-according-to-reports-bytedance-alibaba-and-tencent-order-3-million-cards-despite-warnings-that-only-10-percent-of-orders-are-fulfillable",
   "summary": "중국 빅3(텐센트, 알리바바, 바이트댄스)가\nAI 야망 실현 위해 350억 달러 상당\nRTX Pro 5500 GPU 주문했음.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-20 10:15",
-  "tag": "실적",
-  "title": "Amazon’s AI Infrastructure Spending Soars, Resulting In Negative Cash Flow, As Report Claims $5 Billion Of NVIDIA GB300 Rack Deliveries Happened In August Alone",
-  "source": "Wccftech",
-  "url": "https://wccftech.com/amazon-free-cash-flow-negative-ai-infrastructure-spending/",
-  "summary": "아마존이 NVIDIA GB300 랙을 대규모로 선구매했음.\n8월에만 50억 달러 규모의 납품이 있었고, 이후에도 월 30억 달러가 예상됨.\n이에 따라 아마존의 잉여현금흐름이 급감했으며, 개선 전망은 불투명함.",
   "importance": 4
  }
 ]
