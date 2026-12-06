@@ -1,5 +1,23 @@
 [
  {
+  "ts": "2026-12-07 01:06",
+  "tag": "규제",
+  "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
+  "source": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+  "summary": "300개 이상 기업이 제재에도 불구하고 러시아에 엔비디아 GPU를 1억 800만 달러 상당 수출했음.\n대부분 기업은 1회만 수출했음.",
+  "importance": 4
+ },
+ {
+  "ts": "2026-12-06 23:48",
+  "tag": "규제",
+  "title": "Blanche says US is investigating Nvidia 'because of who they are'",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDlPNUh5eHpwQmVRSnBaSHIzUk5vVDRCNlZpQjZkUl9SRVpvSTlEaWl0UGdrWkxlQWRoZUxrRVNTbE91aXdGRzdMa3J6SzdHbDRWNnY4eTdRUlFUUi1TRzFYYmtRRVZWd1BSRllfSjNwcmlzZWJHZWFQWGlVWGVuUTdKYVN2ZGNWSkRlemJHY05aTDNVYmV0YkkyTWVSR2M3bmcyNnBsR1FpSHc?oc=5",
+  "summary": "미국 정부가 엔비디아를 조사 중임.\n조사 이유는 회사의 위상 때문이라고 함.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-06 07:28",
   "tag": "기타",
   "title": "Elon Musk Puts Out Urgent Call For Online NVIDIA GB300 Clusters, Says SpaceX “Desperately” Seeks Compute For Grok Inference So Colossus 2 Can Focus Entirely On Training",
@@ -699,24 +717,6 @@
   "source": "TechCrunch",
   "url": "https://techcrunch.com/2026/10/20/ex-nvidia-turned-vc-amulya-vishwanath-physical-ai-is-in-its-lego-era/",
   "summary": "로보틱스 분야의 \"ChatGPT 순간\"이 곧 올 것이라는 전망임.\nAI 칩 스타트업 엑셀러레이터 출신 VC의 예측임.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-21 00:51",
-  "tag": "수주",
-  "title": "EXCLUSIVE: ByteDance, Alibaba, Tencent place over $35 billion worth of Nvidia chip orders",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOXBuUld1bXhxNWlQNktuUmYxOWpVRFlnN0dialpvZlhYM1JLVzE1N0VBSUVNbUlCNmwtN2RVWXRkd1VUV3BRSV9aMGJGMkpxQUk4VWZ1dUt5YjZpdmthQVZ3REFHUzBmV3B0SFJwOFFsMl9fb3l0Y3F0Z1FXbDAxSFhTbV9peVVDQ3FKRnp3NjVDdEpRVHdIOG04SjctLWRRTzN2bDM1a2QxaGdZMHlJV0hGS1FObHFKTVNiS3hvXzZsUzdvMktteFBvSGNEZw?oc=5",
-  "summary": "바이트댄스, 알리바바, 텐센트가 엔비디아에 350억 달러 이상 칩 주문했음.\n이들 중국 빅테크 기업들의 대규모 AI 칩 구매는 AI 칩 시장의 수요 확대와 공급망에 중요한 영향을 줄 수 있음.",
-  "importance": 5
- },
- {
-  "ts": "2026-10-20 21:10",
-  "tag": "수주",
-  "title": "China’s tech giants drop $35 billion on export-compliant Nvidia RTX Pro 5500 workstation GPU orders to power AI ambitions, according to reports",
-  "source": "Tom's Hardware",
-  "url": "https://www.tomshardware.com/pc-components/gpus/chinas-tech-giants-drop-usd35-billion-on-export-compliant-nvidia-rtx-pro-5500-workstation-gpu-orders-to-power-ai-ambitions-according-to-reports-bytedance-alibaba-and-tencent-order-3-million-cards-despite-warnings-that-only-10-percent-of-orders-are-fulfillable",
-  "summary": "중국 빅3(텐센트, 알리바바, 바이트댄스)가\nAI 야망 실현 위해 350억 달러 상당\nRTX Pro 5500 GPU 주문했음.",
   "importance": 4
  }
 ]
