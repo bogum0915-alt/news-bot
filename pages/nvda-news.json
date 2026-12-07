@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-07 11:14",
+  "tag": "기타",
+  "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+  "source": "Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
+  "summary": "엔비디아의 칩 선적 검토 소식에 대만 증시가 5% 급락했음.\n이는 AI 칩 수요 및 공급망 변화에 대한 시장의 우려를 반영함.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-07 01:06",
   "tag": "규제",
   "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
@@ -708,15 +717,6 @@
   "source": "Reuters",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYlBQZWpwdUJacndaVm1uenphRkZIRXpUMk9aRF9kZURpUm1tUEYtMkJMZ2hzSW5mUFpISFA5d0JtTV9xSm81OVJ2TklDNjAyaE1pSE9XQzJmdlptZTJqNHNiTFRGdzFTeTdSMDFqNnNrUm5INW5ma1VzYUVRUGNYV1YyTTRuTFE5ZU56cFF4N3EtVVNKa0E?oc=5",
   "summary": "Nvidia가 AI 산업의 핵심 중앙은행 역할을 하고 있음.\nAI 칩 공급 부족 현상이 지속되면서,\nAI 개발사들이 Nvidia에 대한 의존도를 높이고 있음.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-21 01:20",
-  "tag": "기타",
-  "title": "Ex-Nvidia-turned-VC Amulya Vishwanath: ‘Physical AI is in it’s LEGO era’",
-  "source": "TechCrunch",
-  "url": "https://techcrunch.com/2026/10/20/ex-nvidia-turned-vc-amulya-vishwanath-physical-ai-is-in-its-lego-era/",
-  "summary": "로보틱스 분야의 \"ChatGPT 순간\"이 곧 올 것이라는 전망임.\nAI 칩 스타트업 엑셀러레이터 출신 VC의 예측임.",
   "importance": 4
  }
 ]
