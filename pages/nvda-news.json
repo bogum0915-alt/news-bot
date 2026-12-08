@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-08 23:00",
+  "tag": "규제",
+  "title": "Chinese smugglers turn to Europe as Nvidia ends shipments to Southeast Asia",
+  "source": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-smugglers-turn-to-europe-as-nvidia-ends-shipments-to-southeast-asia-ai-gpu-shortage-in-china-threatening-to-slow-ai-development",
+  "summary": "Nvidia, 동남아시아 수출 통제로 불법 유통망 차단.\n싱가포르, 태국 등에 데이터센터 수출 허가제 도입.\n중국 밀수업체, 유럽으로 경로 변경 시도 중임.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-07 11:14",
   "tag": "기타",
   "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
@@ -708,15 +717,6 @@
   "source": "Wccftech",
   "url": "https://wccftech.com/chinese-tech-giants-reject-huawei-ai-accelerators-favor-nvidia-rtx-pro-5500/",
   "summary": "중국 빅테크 기업들(ByteDance, Alibaba, Tencent)이\nNVIDIA RTX PRO 5500 3백만 대 이상 주문했음.\n화웨이 AI 가속기 대신 NVIDIA GPU 선호함.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-21 04:03",
-  "tag": "기타",
-  "title": "Breakingviews - COMMENTARY: Nvidia emerges as the central bank of AI",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYlBQZWpwdUJacndaVm1uenphRkZIRXpUMk9aRF9kZURpUm1tUEYtMkJMZ2hzSW5mUFpISFA5d0JtTV9xSm81OVJ2TklDNjAyaE1pSE9XQzJmdlptZTJqNHNiTFRGdzFTeTdSMDFqNnNrUm5INW5ma1VzYUVRUGNYV1YyTTRuTFE5ZU56cFF4N3EtVVNKa0E?oc=5",
-  "summary": "Nvidia가 AI 산업의 핵심 중앙은행 역할을 하고 있음.\nAI 칩 공급 부족 현상이 지속되면서,\nAI 개발사들이 Nvidia에 대한 의존도를 높이고 있음.",
   "importance": 4
  }
 ]
