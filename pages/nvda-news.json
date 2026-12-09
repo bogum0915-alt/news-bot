@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-09 20:17",
+  "tag": "규제",
+  "title": "U.S. data center deals favored by Nvidia sellers as China curbs hit",
+  "source": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92YnV3VVQyLWxRRTVsX3VHSkRNMmZHVGl6eGdtM2tHVFQySlNzZ0wwMVotdHBhTmV5T21SVkVWdFo5UnpoMWlpR2FaRGVYYWZNUHphY21FT0dJd0lxYzQ2XzZRUzNjemh4SWFacE00X0MwYVZBTUVGNUstTFY?oc=5",
+  "summary": "미국 데이터센터, 엔비디아 판매자에 유리하게 작용함.\n중국 수출 통제 영향으로 중국 대신 미국 쪽으로 수주 몰리는 추세임.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-08 23:00",
   "tag": "규제",
   "title": "Chinese smugglers turn to Europe as Nvidia ends shipments to Southeast Asia",
@@ -708,15 +717,6 @@
   "source": "CNBC",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaDRqRlJqYUdGSGUtLXZVWFhCMXpqbVYxdW9KbGhNYlNrSU1iUmJHUWJzME9YRzlqaE8wM0EtT2gzWURaQ3hmeFlYTW1pQ05GTFFNejk3TTE1ZjZkLWEyM2pHVUhKM1ZFaTlOdGNwQXRPZVEwWDNuS2E2bXVGOE50Sl82OWsyOWlSMENkNno2Q0Q5emR3VFNXQmhPYkJPTElzdFNIOdIBqgFBVV95cUxPX0huODduWnJfRDdzYWpUc2tQTGpKdWUwdEJzX2FkYThGTWtLSWJ5cnE1VVhwUXZFanoxWHA5VGhFcEo3eDBVUm5lVUVyZ0UzZnVTNjhZbk04ODFDQXY4U0FxV2RDSzJUWVlzRGJUVWtZYU1hcWVERjVLYkxTaldLc3pwSW5wbGQyYUd2NTE0T0puUTJKaGR4S2dhYlh2YlBhVjBLY2Z3NHFPdw?oc=5",
   "summary": "Nvidia가 트럭 운송 가능한 Vera Rubin 랙 발표했음.\nAI 워크로드를 위한 고성능 컴퓨팅 솔루션임.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-21 20:26",
-  "tag": "수주",
-  "title": "Chinese Technology Giants Reject Huawei’s Inferior AI Accelerators As They Show Affinity Towards RTX PRO 5500, Despite NVIDIA’s Uncertainty In Fulfilling Orders",
-  "source": "Wccftech",
-  "url": "https://wccftech.com/chinese-tech-giants-reject-huawei-ai-accelerators-favor-nvidia-rtx-pro-5500/",
-  "summary": "중국 빅테크 기업들(ByteDance, Alibaba, Tencent)이\nNVIDIA RTX PRO 5500 3백만 대 이상 주문했음.\n화웨이 AI 가속기 대신 NVIDIA GPU 선호함.",
   "importance": 4
  }
 ]
