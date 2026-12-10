@@ -1,5 +1,41 @@
 [
  {
+  "ts": "2026-12-11 03:48",
+  "tag": "규제",
+  "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
+  "summary": "엔비디아 CEO 젠슨 황의 연봉이 1달러로 삭감됐음.\n이는 엔비디아의 법적 분쟁 심화를 반영함.",
+  "importance": 4
+ },
+ {
+  "ts": "2026-12-11 03:45",
+  "tag": "기타",
+  "title": "Read Nvidia CEO Jensen Huang’s Message to Intelligence Committee",
+  "source": "Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHFSVk85NWlfWUZIUXNWb2QzREZZak5teE9CVVRFTHBRSy0tbEo1aGtRUHZheF9WemJOVXE0VWtNd19BQVRxdVlPNl9HNThDcDFsMXdxbVZua0FXbjFkTFFSSTQ0QThVampDenFldmRBMVZGb2RCR0JPa3hNWU9PeWxuSGxQdUZMV0pIc1h5eTBzWWx4Ym1IVEVrTGFkRnQtTVpucUVfLVJUVzdnZlhzaUI4Z2hVdw?oc=5",
+  "summary": "엔비디아 CEO 젠슨 황, 미 정보위원회에 메시지 전달.\nAI 칩 공급망 및 기술 개발에 대한 핵심 인사 발언.\nAI 산업의 미래 전략 방향에 대한 중요한 시사점 제공 가능성이 있음.",
+  "importance": 4
+ },
+ {
+  "ts": "2026-12-11 03:45",
+  "tag": "기타",
+  "title": "Nvidia Says It Will Control Where Chips Are Used, Keep Ownership",
+  "source": "Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUVfS2p5a2gxS3BfNjFlUFlNVVY0RUdfVEZqR1dFT1lSWS1YNDdPMXNNazJ6MkpHeHdwd0VLYlV1T2NVQzluLTRWUlQzdGQtcGl2OWJuQzlsMU5pLU1SWV9UOHh5WlFFdDg3XzlGNGlCek5zM3JjYnVQVGoybFhWVGRWTXIxcVJjQnVrUDdpMU5pbmJIaHhGbmJ3RDM5dEN2a3dWYmRjVXlFRUR1R2lYQ1NNa00?oc=5",
+  "summary": "Nvidia가 칩 사용처를 통제하고 소유권을 유지할 것이라고 밝힘. 이는 AI 칩 공급망 및 고객 관계에 중요한 영향을 미칠 수 있는 발언임.",
+  "importance": 4
+ },
+ {
+  "ts": "2026-12-11 03:32",
+  "tag": "규제",
+  "title": "Nvidia’s Huang to Be Pressed by Congress on Chinese Spying Risks",
+  "source": "Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS181ZUI3R1N5TXp2ZlpUQTIzODkwbmZ3WG42bTZteWJuWngtcmdYZllibGowbWZTRWloN1c5QjRVaFpkMXVjTFV2MmNiVzFOelpiTzV0TWYtX3lXSmVBOWVSa1R3QmR2OTNSVHBnN3NJQmRRVEoxWDd2U1l3Vkp3OUdDTWZRMU9lM1BVamllREQ0bWdtSE1RRk9BTUVhaE5EamlhVHhCd3ZTY2tEZ3RCak43ZkdGdw?oc=5",
+  "summary": "Nvidia CEO 젠슨 황이 미국 의회에서 중국의 스파이 위험에 대해 질문받을 예정임.\n이는 AI 칩 공급망 및 지정학적 리스크와 관련될 수 있음.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-09 20:17",
   "tag": "규제",
   "title": "U.S. data center deals favored by Nvidia sellers as China curbs hit",
@@ -681,42 +717,6 @@
   "source": "The Information",
   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdk42anJHNXZZdl9CY3ZJRGRNODcxR2x5V2tleWNwVkNvSWZaaWN4cW9RUEM3OVo1U0RTWTFoUjV2a3lGZXFHRkpjOGR2OVF2enNVYWpEMTloMVFEMDNLOW00Ul82THNXaTBua3U4c0VKV0lSWEVRZk9IVWVZblRtd3V6TjJUVG1DaUF3WEtfSU9oTE4wODdEN3UtT2dGc3RFMTFyWGpqSTM5UHdTdF84R1R4MmR0NHc?oc=5",
   "summary": "Nvidia가 데이터 센터 수요 급증에 대응하기 위해\n오래된 전화국 건물을 개조하여 AI 훈련 센터로 활용하고 있음.\n이를 통해 전력 및 냉각 시스템을 효율적으로 구축하려는 시도로 보임.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-05 20:54",
-  "tag": "규제",
-  "title": "EXCLUSIVE: Nvidia chips pile up in Hong Kong as China withholds import approval",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZHNUQnlURFBWSTlTSE5wNWUzekR0cDZfcWQzQVRFLVNweXJiSGhtSFZ6cWdvMXF4SHpLRy1YT1Y2QjJZMGxRajNaRGQ1Y25SVGkycEphaU4zTTRJSzV0QjNPTFMxeEl0Mm9CdGFQc0JJTHBNemVoSXdkTnhsR1FNR0t1b2hoUHdfSW0yVnlGMl95Qkd4dDAtMGdhYTFhUzRhc0U1Mm9fdGxLRnhacUNr?oc=5",
-  "summary": "홍콩에 엔비디아 칩 재고가 쌓이고 있음.\n중국 정부가 수입 승인을 보류했기 때문임.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-22 22:12",
-  "tag": "기타",
-  "title": "Nvidia's Jensen Huang says he sees no sign of a 2029 memory glut: 'You can always use more'",
-  "source": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT2F6ekhMbjE1SFdLRUhlWE5xVnlBVE80VmVCaldMMXhhQzB3dGxuTDdGbXNhakQ3cUhCWFpidWdkdUFxcDE2WDlwVlFlWFpOOUY1Vk5OMDdFRGdNbTM4NkhSRm93bE9rQW1RVEQzSXB6LVRMM0QtdmJxWDhxVFVqV0Zkay1EMFXSAYwBQVVfeXFMT2ZPbWM0aDdnNUxPTFRhSGxBTkFCQlI1c3R2MGtlQWdCdWRvTEZ4amw3MW40NTVIQU5JRVRGSDlsbTRTaW1wc1dZQWgwLUl4MVd4THZxTVk5Z1Zzd1lhbFFtSjYzbXF6RzEyTkxVRV9mTzQ4LUlsbDJnQ0E5dFJHMW1mNVZWc1VMeWJTT1Y?oc=5",
-  "summary": "엔비디아 젠슨 황 CEO가\n2029년 메모리 과잉 징후 없다고 언급함.\n\"메모리는 항상 더 많이 사용될 수 있다\"고 강조함.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-22 01:53",
-  "tag": "제품",
-  "title": "NVIDIA’s Jensen Huang Says GPUs Now Last 8 Years Or More, While Elon Musk Says Even Older GPUs Deliver A Higher “Intelligence Per Watt”",
-  "source": "Wccftech",
-  "url": "https://wccftech.com/nvidias-jensen-huang-says-gpus-now-last-8-years-or-more-while-elon-musk-says-even-older-gpus-deliver-a-higher-intelligence-per-watt/",
-  "summary": "NVIDIA CEO 젠슨 황과 테슬라 CEO 일론 머스크가\nGPU의 수명이 8년 이상으로 늘고 있다고 언급했음.\n오래된 GPU도 '와트당 지능' 면에서 뛰어나다고 함.",
-  "importance": 4
- },
- {
-  "ts": "2026-10-21 20:30",
-  "tag": "제품",
-  "title": "Nvidia announces plug and play Vera Rubin racks that can be shipped on a truck",
-  "source": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaDRqRlJqYUdGSGUtLXZVWFhCMXpqbVYxdW9KbGhNYlNrSU1iUmJHUWJzME9YRzlqaE8wM0EtT2gzWURaQ3hmeFlYTW1pQ05GTFFNejk3TTE1ZjZkLWEyM2pHVUhKM1ZFaTlOdGNwQXRPZVEwWDNuS2E2bXVGOE50Sl82OWsyOWlSMENkNno2Q0Q5emR3VFNXQmhPYkJPTElzdFNIOdIBqgFBVV95cUxPX0huODduWnJfRDdzYWpUc2tQTGpKdWUwdEJzX2FkYThGTWtLSWJ5cnE1VVhwUXZFanoxWHA5VGhFcEo3eDBVUm5lVUVyZ0UzZnVTNjhZbk04ODFDQXY4U0FxV2RDSzJUWVlzRGJUVWtZYU1hcWVERjVLYkxTaldLc3pwSW5wbGQyYUd2NTE0T0puUTJKaGR4S2dhYlh2YlBhVjBLY2Z3NHFPdw?oc=5",
-  "summary": "Nvidia가 트럭 운송 가능한 Vera Rubin 랙 발표했음.\nAI 워크로드를 위한 고성능 컴퓨팅 솔루션임.",
   "importance": 4
  }
 ]
