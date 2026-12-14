@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-14 18:29",
+  "tag": "규제",
+  "title": "NVIDIA’s China Exodus And U.S. Export Controls Extensively Reward Huawei, As Its Ascend 950 Is Projected To Bring $45 billion In AI Chip Profits For 2027",
+  "source": "Wccftech",
+  "url": "https://wccftech.com/nvidia-china-exodus-huawei-ascend-950-45-billion-profits-2027/",
+  "summary": "미국의 대중국 AI 칩 수출 통제 조치가 오히려 화웨이의 AI 칩 사업에 긍정적인 영향을 주고 있음.\n화웨이의 Ascend 950 AI 가속기가 2027년까지 450억 달러의 수익을 창출할 것으로 예상됨.\n2027년 슈퍼노드 시스템 생산 물량이 이미 예약 완료되었음.",
+  "importance": 5
+ },
+ {
   "ts": "2026-12-11 03:48",
   "tag": "규제",
   "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
@@ -708,15 +717,6 @@
   "source": "Wccftech",
   "url": "https://wccftech.com/nvidias-vendor-financing-deals-are-not-a-ponzi-scheme-as-it-is-slated-to-take-out-420-billion-by-putting-in-250-billion-says-tech-venture-capitalist-gene-munster/",
   "summary": "AI 칩 선두주자 NVIDIA의 벤더 파이낸싱 계약이 폰지 사기가 아니라는 VC의 분석이 나왔음.\nNVIDIA는 고객에게 자금 지원으로 AI 인프라 구축을 돕고 있으며, 90년대 닷컴 버블과 다르다고 강조했음.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-06 04:47",
-  "tag": "수주",
-  "title": "Nvidia’s Workaround For Data Center Backlash: Retrofitting Old Telephone Buildings",
-  "source": "The Information",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdk42anJHNXZZdl9CY3ZJRGRNODcxR2x5V2tleWNwVkNvSWZaaWN4cW9RUEM3OVo1U0RTWTFoUjV2a3lGZXFHRkpjOGR2OVF2enNVYWpEMTloMVFEMDNLOW00Ul82THNXaTBua3U4c0VKV0lSWEVRZk9IVWVZblRtd3V6TjJUVG1DaUF3WEtfSU9oTE4wODdEN3UtT2dGc3RFMTFyWGpqSTM5UHdTdF84R1R4MmR0NHc?oc=5",
-  "summary": "Nvidia가 데이터 센터 수요 급증에 대응하기 위해\n오래된 전화국 건물을 개조하여 AI 훈련 센터로 활용하고 있음.\n이를 통해 전력 및 냉각 시스템을 효율적으로 구축하려는 시도로 보임.",
   "importance": 4
  }
 ]
