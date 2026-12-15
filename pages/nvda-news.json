@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-15 15:17",
+  "tag": "실적",
+  "title": "Morning Bid: Nvidia's China pullback clouds Oracle's AI cheer",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vbU1JRWtiMUNPZ3FiZkRkS0plZDR6amgzLVFmM3l3V3N0RW1Bc0FyM2RrU0w1UTdwNS0tNVBuSTRyLTFYX1lzdnpNMHVESi1ER21JMmhXSlluWWliUWNZdkU4NktSbUdlWGlfRW9LMGNSc0FnVUVVQkhYSzhoUkE?oc=5",
+  "summary": "엔비디아의 중국 시장 철수가 오라클의 AI 사업에 영향을 줄 수 있음.\n이는 AI 칩 공급망 및 관련 기업들의 실적에 영향을 미치는 요인이 될 수 있음.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-14 18:29",
   "tag": "규제",
   "title": "NVIDIA’s China Exodus And U.S. Export Controls Extensively Reward Huawei, As Its Ascend 950 Is Projected To Bring $45 billion In AI Chip Profits For 2027",
@@ -708,15 +717,6 @@
   "source": "Tom's Hardware",
   "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-tightens-tracking-of-ai-gpus-in-southeast-asia-as-chinese-chip-smuggling-draws-scrutiny-report-claims-cloud-providers-must-join-monitoring-program-to-qualify-for-official-partner-status",
   "summary": "Nvidia가 동남아 AI GPU 불법 유통 방지.\nCSP 파트너십에 GPU 추적 프로그램 의무화.\n미국 수출 통제 강화에 따른 조치임.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-06 05:20",
-  "tag": "기타",
-  "title": "NVIDIA’s Vendor Financing Deals Are Not A Ponzi Scheme As It Is Slated To “Take Out $420 Billion” By Putting In $250 Billion, Says Tech Venture Capitalist Gene Munster",
-  "source": "Wccftech",
-  "url": "https://wccftech.com/nvidias-vendor-financing-deals-are-not-a-ponzi-scheme-as-it-is-slated-to-take-out-420-billion-by-putting-in-250-billion-says-tech-venture-capitalist-gene-munster/",
-  "summary": "AI 칩 선두주자 NVIDIA의 벤더 파이낸싱 계약이 폰지 사기가 아니라는 VC의 분석이 나왔음.\nNVIDIA는 고객에게 자금 지원으로 AI 인프라 구축을 돕고 있으며, 90년대 닷컴 버블과 다르다고 강조했음.",
   "importance": 4
  }
 ]
