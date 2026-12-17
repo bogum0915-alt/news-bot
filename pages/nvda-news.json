@@ -1,5 +1,23 @@
 [
  {
+  "ts": "2026-12-17 23:55",
+  "tag": "규제",
+  "title": "Senators grill Commerce Secretary Lutnick over Nvidia chip smuggling",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5",
+  "summary": "미국 상원의원들이 중국으로의 엔비디아 칩 밀수출에 대해 상무장관을 질책했음.\n이는 AI 칩 공급망에 대한 규제 강화 움직임을 시사함.",
+  "importance": 4
+ },
+ {
+  "ts": "2026-12-17 23:54",
+  "tag": "규제",
+  "title": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzdJaUdCUWV3VDJLTjQ3NVFTZGh6MGd0S2gwX2F6ejlDbUk3RzB0bS1fQ0NsNzhLT3RyTlREeG1qZ0Z4WktIc25lcFNqemh0SU0yWUpIWXF3RG5nYW50aGVWdHZ4ZFpxS3F1TWtfUkJ6V25wb0lYVEhWWHdJMlRQbXdDWHRQdzI2Zk1kOEpBZWFXVkNsRC1kNzFYTkNIWG95UEV4SDBVMEt4YUNJUll6LWdkX0s?oc=5",
+  "summary": "미국 상원 위원회가 엔비디아 이사회에 대한 소환장 발부를 위협했음.\n중국으로의 칩 수출에 대한 증언을 강제하기 위한 조치임.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-17 16:32",
   "tag": "규제",
   "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
@@ -699,24 +717,6 @@
   "source": "CNBC",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMEhfcnZKYmpFTzJhUHRWdHZOZUhpX3ZvV09aWVkyMTNXZE13N2RBTW1Gdi1Ga2U2VTlkVThiOVNGOF83WGNTdkFtdnN3dURXYy1qb1M5b1ByeHVvaDlWWThYSEcwRUdaQzd4dFo5RzNnZk9JTzV0emhUQm9xc2dqU1V6RTVkMlByQ1JaUVNvcFhXLTVq?oc=5",
   "summary": "Nvidia CEO의 스캔들과 첩보 조사 관련 소식이\n미국 국가 안보와 AI 산업에 미치는 중요성을 부각함.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-09 06:48",
-  "tag": "규제",
-  "title": "U.S. Cleared Nvidia Chips to Chinese Firms With Empty Offices and Troubling Ties",
-  "source": "The New York Times",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRlJEVDBTejg0VUNTOGFiekp4MFdyWVkxaWg3OFpBR0Q1QW1FTTNkU2t6YzllLTlhM0hxbFUzS3VuUzhOdi1vNURJOXBzZHI4eHZ0WURLcmljcTQ3ZEM4b2c1YVRPd3hoS3phLVVtbE5YcHA5MXExajJCQUl5R2VnOFZlSGNfbUxKNjlF?oc=5",
-  "summary": "미국이 중국 기업에 엔비디아 칩 수출 허가했음.\n해당 기업은 유령 사무실 보유 및 수상한 관계 의혹이 있었음.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-09 03:06",
-  "tag": "규제",
-  "title": "Nvidia CEO Jensen Huang faces bipartisan congressional scrutiny over reported China spy link",
-  "source": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTlFBMTZ4RFd1bzZnam9ka1FLSTYwWFBVYmt2aHpxZlJ4YnlpWGJabUZMVEt1cENPOU84VnhRLVJWM3YyaFlMeFNxNWExLUNqWk8wQ1NoTmdUZVY0ckpyUlJlVHc5aHZ0V1RtUmFib1J2Rl8waXBiLVZyNzZoNWU5Nw?oc=5",
-  "summary": "Nvidia CEO 젠슨 황, 중국 스파이 연루 보도로.\n미 의회 초당적 조사 직면했음.\n이는 AI 칩 공급망 및 규제 리스크 부각시키고 있음.",
   "importance": 4
  }
 ]
