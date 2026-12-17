@@ -1,5 +1,23 @@
 [
  {
+  "ts": "2026-12-18 04:49",
+  "tag": "규제",
+  "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
+  "source": "The New York Times",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3BKTlhqZFdHaUtOek5mMV81MWNUVEJrTk0yeXk2empnOUhrR0F6ZExwNklrRWZlYzlnUHhOMnRtc21FaEZDTmNyQlkyYndtZWpSRzBUY1BFa0Z0XzY2cm44bExaVGN5ZkdMUXMyNVk1Q2JmdHhkZ2ZhaE1jcnhmVjlUY2JRcDMtQ3pydGhyYU9QQWlQWlhUYmRJNHNCdw?oc=5",
+  "summary": "Nvidia 스캔들과 관련하여 Alice Huang에 대한 기소 가능성을 Lutnick이 언급했음.\n이는 Nvidia 및 관련 AI 칩 공급망에 큰 영향을 줄 수 있는 법적 리스크임.",
+  "importance": 5
+ },
+ {
+  "ts": "2026-12-18 03:54",
+  "tag": "규제",
+  "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
+  "source": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pR0FmNjhhdE12UW9adFYxWWUxN2F6SEIwbG5Fcl92bVVWdkNuNVl5MTNLaktQaUhsUjRrVGdJRlJqOWRsSzM0LVd2ZDRscXlJV25rOG9mcHp4bWxqVDFGZE9SdEdYNWFoLVBiRlllT2dTUFZUN1lYczVsbVNtVGPSAYQBQVVfeXFMTjJMdm9jU3BWbzBwTklrekVacnU0RmFJSkhTeWFMUi14M3RPU3oxTnQ4Z1J2SXZacnd3UFQtMGlSOHRnak9DSm9jM2lvajZiYnA5bHp2NFBfTHVGeDZXcFZCbWVta1JsUEhXb1MtdFVRLVZKN3pfRWgtTk9UOGNBaVZ4MG9B?oc=5",
+  "summary": "미국 상무부가 Megaspeed에 대한 칩 판매 제한 속도에 대해 Lutnick이 옹호했음.\n해당 내용은 칩 판매 규제와 관련된 것으로 보임.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-17 23:55",
   "tag": "규제",
   "title": "Senators grill Commerce Secretary Lutnick over Nvidia chip smuggling",
@@ -699,24 +717,6 @@
   "source": "Wccftech",
   "url": "https://wccftech.com/nvidia-intervened-federal-investigation-megaspeed-ai-chip-smuggling-probe/",
   "summary": "NVIDIA, AI 칩 밀수 조사 관련 연방 수사 방해 의혹에 휩싸였음.\n상무부에 개입하여 조사 과정에 어려움을 야기했다는 보도 나왔음.\n이전 CEO와의 개인적 관계 관련 의혹에 이어 또 다른 악재 직면했음.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-09 09:33",
-  "tag": "규제",
-  "title": "Nvidia Opens Investigation Into Jensen Huang’s Relationship With Chinese Spy",
-  "source": "The New York Times",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaHdZZkpucG9aOVF5R2JPeHljWV85XzlhbUxnbUREYWlKQzBiR1UzeWxwaF9EMnpDajI1aXlmMlo0aENzeGdyRzJDSEtJR0xVanhFSkN3bXE0R1FYV2VWZHdIV1A1MmFlczN4VnRZcVZ5QV9xdUlxZXVlZVl3eHRqVWxsVmE1dktHZzdnelB0ZjUwejJj?oc=5",
-  "summary": "Jensen Huang의 중국 스파이 연루 의혹으로\nNvidia가 조사 착수했음.\n이는 AI 칩 공급망 및 지정학적 리스크에\n중대한 영향을 줄 수 있음.",
-  "importance": 5
- },
- {
-  "ts": "2026-11-09 09:24",
-  "tag": "기타",
-  "title": "Nvidia's importance to U.S. national security and AI trade highlighted in CEO affair and spy probe",
-  "source": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMEhfcnZKYmpFTzJhUHRWdHZOZUhpX3ZvV09aWVkyMTNXZE13N2RBTW1Gdi1Ga2U2VTlkVThiOVNGOF83WGNTdkFtdnN3dURXYy1qb1M5b1ByeHVvaDlWWThYSEcwRUdaQzd4dFo5RzNnZk9JTzV0emhUQm9xc2dqU1V6RTVkMlByQ1JaUVNvcFhXLTVq?oc=5",
-  "summary": "Nvidia CEO의 스캔들과 첩보 조사 관련 소식이\n미국 국가 안보와 AI 산업에 미치는 중요성을 부각함.",
   "importance": 4
  }
 ]
