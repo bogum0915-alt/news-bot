@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-17 16:32",
+  "tag": "규제",
+  "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5",
+  "summary": "중국 기업들이 미국 규제를 피해 AI 칩 접근 경로를 모색 중임.\n미국의 수출 통제 강화로 인해 칩 확보에 어려움을 겪고 있음.\n이는 AI 칩 공급망 및 지정학적 리스크에 대한 투자자의 주의를 요함.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-16 21:57",
   "tag": "규제",
   "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
@@ -708,15 +717,6 @@
   "source": "CNBC",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTlFBMTZ4RFd1bzZnam9ka1FLSTYwWFBVYmt2aHpxZlJ4YnlpWGJabUZMVEt1cENPOU84VnhRLVJWM3YyaFlMeFNxNWExLUNqWk8wQ1NoTmdUZVY0ckpyUlJlVHc5aHZ0V1RtUmFib1J2Rl8waXBiLVZyNzZoNWU5Nw?oc=5",
   "summary": "Nvidia CEO 젠슨 황, 중국 스파이 연루 보도로.\n미 의회 초당적 조사 직면했음.\n이는 AI 칩 공급망 및 규제 리스크 부각시키고 있음.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-08 09:00",
-  "tag": "수주",
-  "title": "NVIDIA’s Development Of Custom HBM Drops Samsung’s And TSMC’s Foundry Rivalry, As Both Manufacturers Join Forces To Develop “Base Die” On The 3nm Node [Update]",
-  "source": "Wccftech",
-  "url": "https://wccftech.com/nvidia-custom-hbm-samsung-tsmc-3nm-base-die/",
-  "summary": "TSMC가 NVIDIA의 맞춤형 HBM용 베이스 다이 양산을 맡게 됐음.\n3D DRAM 생산 요청 가능성도 제기됐으나 TSMC는 부인했음.",
   "importance": 4
  }
 ]
