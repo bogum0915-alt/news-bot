@@ -1,5 +1,23 @@
 [
  {
+  "ts": "2026-12-18 08:13",
+  "tag": "규제",
+  "title": "Watch Live: Lutnick Testifies Before Senators on Nvidia Chips and China",
+  "source": "The New York Times",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXBDS1NQXy1GRGQzM3FaNzdxZkhJQ1Fqa3lSUXR1dzc0SThYa252OTdoTWFWd3VNbnYxMEQ3Wl9BVldWRmFxR3M1NlZsVi0tSTF0c0hoNHpHdVY5ZWlObkFJVFB2Wk1HdGFQOXR3aDk2RDFSalh4bTA5TVZPTDY3YjJENGdiQkE4VkhlNmdHQ3BCQQ?oc=5",
+  "summary": "Nvidia 칩과 중국 시장에 대한 Lutnick의 상원 증언이 있었음.\n이는 AI 칩 공급망 및 규제 환경에 대한 중요한 시사점을 제공할 수 있음.",
+  "importance": 4
+ },
+ {
+  "ts": "2026-12-18 06:59",
+  "tag": "규제",
+  "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+  "source": "The New York Times",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTkxTVUZDSWY1UzhSMDk4VDBCSnZTdncxLTlXdWZ0anU3NXB2R2JsV2JEZ2lEbG5ZQTE1YjRDdUtQMTlqbUhOYlZtUkxHcXM4Q0NRdF9FdEMtT1oxMkdMVC1QM2NOM250NHJNcmdwZTJzRVdScXZLeW9FVUJWQlMzVGNudnJpZXJqT1pSQnJIc2NhMVNo?oc=5",
+  "summary": "Nvidia CEO 젠슨 황이\n미국 상원의 청문회에\n출석할 예정임.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-18 04:49",
   "tag": "규제",
   "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
@@ -699,24 +717,6 @@
   "source": "Wccftech",
   "url": "https://wccftech.com/nvidia-ceo-huangs-troubles-send-shockwaves-across-ai-chip-supply-chains-as-chatter-starts-about-firm-losing-dominance-to-custom-asic-ai-chips/",
   "summary": "NVIDIA CEO의 최근 문제가 AI 칩 공급망에 파장을 일으키고 있음.\n주요 GPU 공급사인 NVIDIA의 주문 둔화 루머가 돌고 있음.\nAMD와 맞춤형 AI 칩(ASIC) 설계 업체들이 수혜를 볼 것이란 전망임.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-10 18:20",
-  "tag": "기타",
-  "title": "Answering the big questions on Nvidia's future",
-  "source": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbE5QNVdrWkFSdGE3YkdyNEdjdFphNVB5emx0YWVpdEVWbk5KWlEtRW9SYUVWaFBxZnBUMnljWGpLTUUzTng2UFBQaVhDd05HVVRiYUZyZzh1UG5jVzVES0FUZWVtQ2lXTTFqdC02VENrdEd6aVZ6d3N5YXJld0VfUXVkaldpUDluZDNMMFQycEJxQQ?oc=5",
-  "summary": "Nvidia의 미래에 대한 주요 질문들을 다루는 기사임.\nAI 칩 시장에서의 경쟁 우위 및 성장 가능성 분석.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-10 03:15",
-  "tag": "규제",
-  "title": "NVIDIA Allegedly Became A Roadblock For Federal Investigation In Megaspeed AI Chip Smuggling Probe After GPU Maker Intervened With Commerce Department",
-  "source": "Wccftech",
-  "url": "https://wccftech.com/nvidia-intervened-federal-investigation-megaspeed-ai-chip-smuggling-probe/",
-  "summary": "NVIDIA, AI 칩 밀수 조사 관련 연방 수사 방해 의혹에 휩싸였음.\n상무부에 개입하여 조사 과정에 어려움을 야기했다는 보도 나왔음.\n이전 CEO와의 개인적 관계 관련 의혹에 이어 또 다른 악재 직면했음.",
   "importance": 4
  }
 ]
