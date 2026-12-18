@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-19 04:35",
+  "tag": "기타",
+  "title": "Watch Nvidia Eyes New Cloud Business Model as Scrutiny Mounts",
+  "source": "Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX0piNVlNZS16eFVSMnhCT29lWUNVOGU2dE1oX1EzRlpXV2lxRFVkYWV0YWpid2hDLWxiZzFlRDFZWHU1QTU0ZUttQi1SYTEyUEkyeVVCdXZESzAzUVlOY3JSamJBbkhZY09Zc1NWLVlvVmJVaktzVlNzN0lXTTNkNzZOTFJlTEU?oc=5",
+  "summary": "엔비디아가 새로운 클라우드 비즈니스 모델을 모색하고 있음.\n규제가 강화되는 가운데 사업 다각화를 꾀하는 것으로 보임.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-18 22:52",
   "tag": "제품",
   "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China",
@@ -708,15 +717,6 @@
   "source": "CNBC",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjJRY2daaGR0MlE5NzU0bndocWZPVF9qODRlRlBzUUVLN1dyNkE2VXlJeUdGanF2NkQ5OGVZMmJTYk9xY244NU9sUHppeFU2dVlHcVRwWFptNG9CSUN6ay1Ic3NVdFJRZTNkY05nQzJJUFJsSVp1N21LRElnSHotZmZyYVR2a25v?oc=5",
   "summary": "젠슨 황 CEO, 워싱턴 D.C. 방문.\n중국 수출 통제 강화 움직임 논의.\nNvidia 경영진의 정치권 접촉 및 수출 규제 영향 주목해야 함.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-12 06:56",
-  "tag": "규제",
-  "title": "Commerce Sec. Lutnick stalled Pres. Trump's Nvidia China chip curbs after talks, according to Axios",
-  "source": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdzFfekpjalpRX0V3RkVtc1kxZW1HOXFFamJWeURrZUx1NG4wa3lod05DdUdRaGwzaTRUZ1p4emJmZ1FMQUR4cWpGcjBjdHo0VktxVEM4bThkaWthanI0TWh3bENRcUgwOXNzN3VuUVpRMXk2b25RN19FbU0yOHo3dHlXUm9yMzRSTkhNck1SLWxKcUNVTmJKRnBoMWVyNnBUemttTXYwV0JkWVRTeGY0OXFJajdPT0FoaG1teUtZdWVDejA3MC02d1RSYW10bWFERGlvMQ?oc=5",
-  "summary": "미국 상무장관이 트럼프 행정부 시절 엔비디아 중국 반도체 수출 규제에 대해 협상 후 보류했었다는 보도가 나왔음.\n이는 AI 칩 기업에 대한 미국 정부의 규제 움직임에 대한 중요한 시사점을 줌.",
   "importance": 4
  }
 ]
