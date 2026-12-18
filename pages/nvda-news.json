@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-18 22:52",
+  "tag": "제품",
+  "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China",
+  "source": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+  "summary": "Nvidia가 AI 서버를 판매 대신 대여하는 새 사업 모델을 도입했음.\n시간당 5달러를 부과하며, 중국으로의 밀수를 막기 위함임.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-18 08:13",
   "tag": "규제",
   "title": "Watch Live: Lutnick Testifies Before Senators on Nvidia Chips and China",
@@ -708,15 +717,6 @@
   "source": "CNBC",
   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdzFfekpjalpRX0V3RkVtc1kxZW1HOXFFamJWeURrZUx1NG4wa3lod05DdUdRaGwzaTRUZ1p4emJmZ1FMQUR4cWpGcjBjdHo0VktxVEM4bThkaWthanI0TWh3bENRcUgwOXNzN3VuUVpRMXk2b25RN19FbU0yOHo3dHlXUm9yMzRSTkhNck1SLWxKcUNVTmJKRnBoMWVyNnBUemttTXYwV0JkWVRTeGY0OXFJajdPT0FoaG1teUtZdWVDejA3MC02d1RSYW10bWFERGlvMQ?oc=5",
   "summary": "미국 상무장관이 트럼프 행정부 시절 엔비디아 중국 반도체 수출 규제에 대해 협상 후 보류했었다는 보도가 나왔음.\n이는 AI 칩 기업에 대한 미국 정부의 규제 움직임에 대한 중요한 시사점을 줌.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-11 01:26",
-  "tag": "기타",
-  "title": "NVIDIA CEO Huang’s Troubles Send Shockwaves Across AI Chip Supply Chains As Chatter Starts About Firm Losing Dominance To Custom ASIC AI Chips",
-  "source": "Wccftech",
-  "url": "https://wccftech.com/nvidia-ceo-huangs-troubles-send-shockwaves-across-ai-chip-supply-chains-as-chatter-starts-about-firm-losing-dominance-to-custom-asic-ai-chips/",
-  "summary": "NVIDIA CEO의 최근 문제가 AI 칩 공급망에 파장을 일으키고 있음.\n주요 GPU 공급사인 NVIDIA의 주문 둔화 루머가 돌고 있음.\nAMD와 맞춤형 AI 칩(ASIC) 설계 업체들이 수혜를 볼 것이란 전망임.",
   "importance": 4
  }
 ]
