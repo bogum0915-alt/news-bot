@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-20 23:43",
+  "tag": "규제",
+  "title": "Chips Export Controls Pass Senate, Head to House for Votes",
+  "source": "Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5",
+  "summary": "미국 상원에서 반도체 수출 통제 법안이 통과되었음.\n이제 하원 표결을 앞두고 있음.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-19 04:35",
   "tag": "기타",
   "title": "Watch Nvidia Eyes New Cloud Business Model as Scrutiny Mounts",
@@ -708,15 +717,6 @@
   "source": "Reuters",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVERVMHpGRTdJWkp4X1FKTTk2N3VEQjhrRVRJSklGY0poVEM3a3dybHVpcW9yZzZGMmN3YlNYUFRZcnRCVWZ0VWtMakdadUg2NWpLZHhEdVZNd1U5X2t1SExpLUpRZ2FZb3pXbWJleG5qSjhSeWhpZXlFTl8zMUsyMV9kUTlpOUFfSGEzblBwVk5pWjZiQzVjWXh5d2psR3lnSzFiRVJzYUhwQmhmejJ0R3dmX0k?oc=5",
   "summary": "Nvidia의 미국 정부 제재 관련 드라마가 칩 수출 통제 논쟁을 재점화했음.\n이는 AI 칩 공급망 전반에 영향을 줄 수 있음.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-12 06:59",
-  "tag": "규제",
-  "title": "Jensen Huang affair in D.C.: Resignation calls and moves to tighten Nvidia China exports",
-  "source": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjJRY2daaGR0MlE5NzU0bndocWZPVF9qODRlRlBzUUVLN1dyNkE2VXlJeUdGanF2NkQ5OGVZMmJTYk9xY244NU9sUHppeFU2dVlHcVRwWFptNG9CSUN6ay1Ic3NVdFJRZTNkY05nQzJJUFJsSVp1N21LRElnSHotZmZyYVR2a25v?oc=5",
-  "summary": "젠슨 황 CEO, 워싱턴 D.C. 방문.\n중국 수출 통제 강화 움직임 논의.\nNvidia 경영진의 정치권 접촉 및 수출 규제 영향 주목해야 함.",
   "importance": 4
  }
 ]
