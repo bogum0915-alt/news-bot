@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-21 02:39",
+  "tag": "규제",
+  "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+  "source": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
+  "summary": "미국 상원이 칩 수출 통제 법안을 승인했음.\n이는 엔비디아 스캔들과 맞물려 하원으로 넘어갔음.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-20 23:43",
   "tag": "규제",
   "title": "Chips Export Controls Pass Senate, Head to House for Votes",
@@ -708,15 +717,6 @@
   "source": "Reuters",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2otaHFORWxkN3E2TnF1cllybUxndHc4b3d1SlI3bExwOWNnV2F6VXRnU2h4eWFWMFBEUy1pcWxhaUNUTVNjZ0NZU21OMTFnRERCeGlMeW9UbkpNa3g2ZDZLNG9VanFCbzk3OGdXWWE4ZFM4MVozZzItTFVWVGdJdXNmTzlGM2U1QWtBYXp5SFhwUWlTQ0sxckxYdjlvZWJFSGFuVUVHSGZwTnJDaXlGRGlFSmllODd3WkpfeF9sOEVxeXdKU3JZ?oc=5",
   "summary": "미국 민주당 상원의원들이\n중국 안보 우려 속에 엔비디아의\n수출 기록 보존을 행정부에 촉구했음.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-12 08:15",
-  "tag": "규제",
-  "title": "NEWSLETTER: Nvidia drama revives chip export ban debate",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVERVMHpGRTdJWkp4X1FKTTk2N3VEQjhrRVRJSklGY0poVEM3a3dybHVpcW9yZzZGMmN3YlNYUFRZcnRCVWZ0VWtMakdadUg2NWpLZHhEdVZNd1U5X2t1SExpLUpRZ2FZb3pXbWJleG5qSjhSeWhpZXlFTl8zMUsyMV9kUTlpOUFfSGEzblBwVk5pWjZiQzVjWXh5d2psR3lnSzFiRVJzYUhwQmhmejJ0R3dmX0k?oc=5",
-  "summary": "Nvidia의 미국 정부 제재 관련 드라마가 칩 수출 통제 논쟁을 재점화했음.\n이는 AI 칩 공급망 전반에 영향을 줄 수 있음.",
   "importance": 4
  }
 ]
