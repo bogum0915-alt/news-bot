@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-22 07:44",
+  "tag": "규제",
+  "title": "House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal",
+  "source": "WSJ",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQVVuMGVFamxjaU1QYVFZMEZLdDdKcU1iNVhGeE1CMWlkLWI0cFVhRUh6MTZ0Y3NfdWpaSlVnU1BzRDY0TzhDS192d1BZQ0kyRGxnNXNRTnpzWWp4bDRwenRrcUI1cGU3b1lWQXBWSVl3QWkta1k1ZGtmWmwtM2FsOG5FVTlUTDh4bnhoRHBBaVZLTHktNTJ0RFR6T3dqaUdKV0hQaGNMQk45aFhyNG5RMUZR?oc=5",
+  "summary": "미 하원이 칩 수출 통제 법안을 만장일치로 통과시켰음.\n이는 엔비디아 관련 스캔들에 따른 조치임.\nAI 칩 공급망에 영향을 줄 수 있음.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-21 02:39",
   "tag": "규제",
   "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
@@ -708,15 +717,6 @@
   "source": "CNBC",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdDk2TnF0RXBEUE9lRmhULURySmpJQUFkTEwteWJrcTlGeU96SDJqYS1VSjZ6cGE2OUYzYW5EQmxBczNaU2VQWEpQeE83RG4zM1REZ2JQMjNLTXdLYm03NEo2WF9kaXE5WWRsU290X2ZvelpPT3oydmxlNktsQmE0cDBNc250SWE1eURROVA0NDM0dkRWeDktVTJHZTZlem14cm1Mb9IBqgFBVV95cUxNTmdqanoyVmdRc3hyWXFQQVh4eFBXSkFZbFJTZ1I5SGJGSVFlWVBvdWhobmU2X2FGR1UxZU01ZEcyekM4eHpTZmZFVEtaT042dW5uUE5fVWJCeWNMMy1lNUJoUW9LUUdncVhjMXZ1ZUZhT05LYkpSVV9QN29odGw4UEhQSFp0U3FfcDlWdkR0Z0ZBT05SSmc5VS1TUUFCMVRzODVwVW9walJkUQ?oc=5",
   "summary": "Jensen Huang의 리더십 공백 가능성이 아시아 반도체 업계에 미칠 영향을 전망함.\nNvidia의 미래 전략 변화와 아시아 칩 제조업체의 포지션 변화를 예측하는 내용임.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-12 12:46",
-  "tag": "규제",
-  "title": "Senior US Democratic senators urge administration to preserve Nvidia export records amid China security concerns",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2otaHFORWxkN3E2TnF1cllybUxndHc4b3d1SlI3bExwOWNnV2F6VXRnU2h4eWFWMFBEUy1pcWxhaUNUTVNjZ0NZU21OMTFnRERCeGlMeW9UbkpNa3g2ZDZLNG9VanFCbzk3OGdXWWE4ZFM4MVozZzItTFVWVGdJdXNmTzlGM2U1QWtBYXp5SFhwUWlTQ0sxckxYdjlvZWJFSGFuVUVHSGZwTnJDaXlGRGlFSmllODd3WkpfeF9sOEVxeXdKU3JZ?oc=5",
-  "summary": "미국 민주당 상원의원들이\n중국 안보 우려 속에 엔비디아의\n수출 기록 보존을 행정부에 촉구했음.",
   "importance": 4
  }
 ]
