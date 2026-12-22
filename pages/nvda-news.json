@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-22 20:07",
+  "tag": "규제",
+  "title": "Explainer: How a new US bill aims to limit chip access for China's AI giants",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanIzWlFCdTZ1bE1DMmVWbkhhNjRxX0I4a3NfYWtRQWV5RVVhY1VNTTVpbzFtQlFMWjlzTjFIazVIanFlOWtaTHNMbnhWZFgtTGY4UzB6N0pkZHZkN1I4bzBmRk16cDVBU2NRWUt1M2pMVWtUdy1zN1RUbUE4Mjg3MXBDSGdoWk1ZRlJ6WEhqZXFUZ3NzMXFjX05TZWRHMWJWTDQyN2phSE9BNkdta1prY0I3LW1fTkU?oc=5",
+  "summary": "새로운 미국 법안으로 중국 AI 기업의 칩 접근 제한 움직임.\nAI 칩 공급망에 미칠 영향 주시 필요함.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-22 07:44",
   "tag": "규제",
   "title": "House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal",
@@ -708,15 +717,6 @@
   "source": "Tom's Hardware",
   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/malaysia-and-singapore-step-up-nvidia-ai-chip-probes-as-charges-brought-against-chinese-national-over-917-smuggled-servers-firm-at-center-of-jensen-huang-controversy-announces-inventory-audit-to-account-for-all-restricted-gpus",
   "summary": "말레이시아와 싱가포르가 엔비디아 AI 칩 관련 조사를 강화했음.\n미국 대중국 수출 규제 우회 가능성과 AI 서버 부품 의혹 때문임.\n917대 AI 서버의 의심스러운 구매 건으로 싱가포르에서 임원 기소됨.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-13 16:29",
-  "tag": "기타",
-  "title": "Nvidia without Jensen Huang. What lies ahead for Asian chipmakers?",
-  "source": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdDk2TnF0RXBEUE9lRmhULURySmpJQUFkTEwteWJrcTlGeU96SDJqYS1VSjZ6cGE2OUYzYW5EQmxBczNaU2VQWEpQeE83RG4zM1REZ2JQMjNLTXdLYm03NEo2WF9kaXE5WWRsU290X2ZvelpPT3oydmxlNktsQmE0cDBNc250SWE1eURROVA0NDM0dkRWeDktVTJHZTZlem14cm1Mb9IBqgFBVV95cUxNTmdqanoyVmdRc3hyWXFQQVh4eFBXSkFZbFJTZ1I5SGJGSVFlWVBvdWhobmU2X2FGR1UxZU01ZEcyekM4eHpTZmZFVEtaT042dW5uUE5fVWJCeWNMMy1lNUJoUW9LUUdncVhjMXZ1ZUZhT05LYkpSVV9QN29odGw4UEhQSFp0U3FfcDlWdkR0Z0ZBT05SSmc5VS1TUUFCMVRzODVwVW9walJkUQ?oc=5",
-  "summary": "Jensen Huang의 리더십 공백 가능성이 아시아 반도체 업계에 미칠 영향을 전망함.\nNvidia의 미래 전략 변화와 아시아 칩 제조업체의 포지션 변화를 예측하는 내용임.",
   "importance": 4
  }
 ]
