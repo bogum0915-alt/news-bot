@@ -1,5 +1,50 @@
 [
  {
+  "ts": "2026-12-23 03:47",
+  "tag": "규제",
+  "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5",
+  "summary": "S&P가 엔비디아 신용 등급을 한 단계 강등했음.\n지배구조 문제와 수출 통제 우려 때문임.",
+  "importance": 4
+ },
+ {
+  "ts": "2026-12-23 03:31",
+  "tag": "규제",
+  "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
+  "source": "WSJ",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tOW92NzhORENSUVhCNHEzSXF0Z1RmYlZjYnlubVJpbTB3d1NiWmYwYzZyWjI2N2hlTklhQ2JtbXBiUWh3QXVNcHpUeFNwZFFmNFRQUzBOLXNPY0NfcWlwX1F4b1BEM2cwTEE?oc=5",
+  "summary": "Nvidia가 중국 수출 통제를 우회하기 위해\n기술적 편법과 규정 준수 노력을 통해\n매출을 유지했음을 WSJ이 보도했음.",
+  "importance": 4
+ },
+ {
+  "ts": "2026-12-23 02:47",
+  "tag": "기타",
+  "title": "S&P Lowers Nvidia’s Credit Rating",
+  "source": "WSJ",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LZ0JpTGxTTnJHS2RDZ2VicUFVWEdmLTBhMmZ4YklyV2k3cFVzT000WFAwRGphMm0tTnh1U2RBaXpnTmNmcnRLMnBBQk1INmNkNU80elhSa0RnYVRXWDZiM1pET0FJXzNBdWxES3hac2xnaXFQTFgzTGFB?oc=5",
+  "summary": "S&P가 엔비디아 신용 등급을 낮췄음.\n이는 엔비디아의 재무 건전성에 대한 우려를 시사함.",
+  "importance": 4
+ },
+ {
+  "ts": "2026-12-23 02:20",
+  "tag": "실적",
+  "title": "Nvidia credit rating lowered by S&P",
+  "source": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY0tDdWdoNFNsMXhRdVdfUVEzWHBtZnNfU2JGOTlYbDlDRF9JdDZIUWlEdEN3R05xT21ZcEhwYkYxTWJCRFZTQ01fajFKQzd0UEllZlRLUERFWlZvd0EzYUNuNldYLXhpTUhDUE1wbDdyZmdXcHFWNGZnZW9SWW1qRUYwOA?oc=5",
+  "summary": "S&P가 엔비디아의 신용 등급을 하향 조정했음.\n이는 엔비디아의 재무 건전성에 대한 평가 변화를 의미함.",
+  "importance": 4
+ },
+ {
+  "ts": "2026-12-23 02:12",
+  "tag": "규제",
+  "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+  "source": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RdTBXR2hJbm15YlV1QUFEbmM5cTNRRGxnTHk2aHhnVVdnNmtxTVlEcDVCTDZoRlI2OHNnMXpCWkttS2tSb3FSSVVYenBBdE1feXZnNl9rLXpMMmtRRVZia2hHUm5jS3pQdUHSAW9BVV95cUxPaUJianFBNmk3VUtIV0FJWEhuVTl2czc3d051VUF4WE5QdDFwOWFFMGJHaFoySXZleHpfNnRfdzZlQ2I5cVBTUE9OWFZkRUVNd01KQjJlN1VDLUhjNHNBQnRKbDJ4Z0loUEdZYWwyUWs?oc=5",
+  "summary": "Nvidia의 신용 등급이 S&P에 의해 강등됐음.\n수출 규정 위반 가능성과 경영진 감독 부족이 원인으로 지목됐음.\n이는 AI 칩 공급망 및 관련 기업 투자에 중대한 영향을 줄 수 있는 사안임.",
+  "importance": 5
+ },
+ {
   "ts": "2026-12-22 20:07",
   "tag": "규제",
   "title": "Explainer: How a new US bill aims to limit chip access for China's AI giants",
@@ -672,51 +717,6 @@
   "source": "Wccftech",
   "url": "https://wccftech.com/elon-musk-warns-nvidia-lose-critical-supply-deals-without-jensen-huang/",
   "summary": "일론 머스크가 젠슨 황의 컴퓨팅 칩 공급 능력에 찬사를 보냈음.\n젠슨 황 없이는 중요한 계약들이 성사되지 못했을 것이라 언급했음.\n하지만 황의 갑작스러운 사임으로 NVIDIA가 공급망 계약을 잃을 위험도 있다고 경고했음.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-15 00:35",
-  "tag": "규제",
-  "title": "U.S. Treasury Secretary questions whether Nvidia knowingly sold AI GPUs to shell companies, says company itself is responsible",
-  "source": "Tom's Hardware",
-  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/u-s-treasury-secretary-questions-whether-nvidia-knowingly-sold-ai-gpus-to-shell-companies-says-company-itself-is-responsible-i-think-it-is-important-that-anyone-at-the-company-there-be-held-accountable-for-that",
-  "summary": "미국 재무장관이 엔비디아가 AI GPU를 유령 회사에 판매했는지 의문을 제기했음.\n회사가 책임을 져야 한다고 발언했으나, 젠슨 황 CEO를 직접 비난하지는 않았음.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-14 23:50",
-  "tag": "규제",
-  "title": "Researchers allege DeepSeek, Kimi, and other Chinese AI models were trained using banned Nvidia Blackwell GPUs",
-  "source": "Tom's Hardware",
-  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-allege-deepseek-kimi-and-other-chinese-ai-models-were-trained-on-export-controlled-nvidia-blackwell-chips-statistical-analysis-on-model-weights-reveals-high-correlation-to-nvidia-hardware",
-  "summary": "중국 AI 모델(DeepSeek, Kimi 등)이\n수출 통제된 엔비디아 Blackwell GPU로\n학습됐다는 연구 결과 나왔음.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-14 17:15",
-  "tag": "실적",
-  "title": "Nvidia’s Meteoric Rise, in One Chart",
-  "source": "WSJ",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTT3UxS2N3Wjg3ZlFSd3h0NXlIcnlSR0tiOVlpMW9LeVFEazNOMWVqZ1ZiYnFHX0x3UmVBdXliczNoNUhaSzl4cVpoZXB5blpWV0gwWUY0V1BFUVlUNzE1QWxZVUZBck1pYnQ0OEpZOE15Y3lHMFI4?oc=5",
-  "summary": "Nvidia의 급격한 성장을 한 장의 차트로 보여줌.\nAI 칩 시장에서의 지배력과 미래 성장 가능성을 시사함.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-14 07:43",
-  "tag": "기타",
-  "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
-  "source": "TechCrunch",
-  "url": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
-  "summary": "엔비디아 젠슨 황 CEO의 이탈로 AI 스타트업 투자 위축 우려.\nVC와 창업자들은 향후 투자 규모 축소와 밸류에이션 하락 예상.\n황 CEO 재임 기간 동안 엔비디아가 AI 스타트업에 수백억 달러 투자했음.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-14 01:15",
-  "tag": "규제",
-  "title": "Malaysia and Singapore step up Nvidia AI chip probes amidst Jensen Huang controversy",
-  "source": "Tom's Hardware",
-  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/malaysia-and-singapore-step-up-nvidia-ai-chip-probes-as-charges-brought-against-chinese-national-over-917-smuggled-servers-firm-at-center-of-jensen-huang-controversy-announces-inventory-audit-to-account-for-all-restricted-gpus",
-  "summary": "말레이시아와 싱가포르가 엔비디아 AI 칩 관련 조사를 강화했음.\n미국 대중국 수출 규제 우회 가능성과 AI 서버 부품 의혹 때문임.\n917대 AI 서버의 의심스러운 구매 건으로 싱가포르에서 임원 기소됨.",
   "importance": 4
  }
 ]
