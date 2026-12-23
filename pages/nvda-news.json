@@ -1,5 +1,23 @@
 [
  {
+  "ts": "2026-12-24 01:40",
+  "tag": "수주",
+  "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
+  "source": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
+  "summary": "중국 기업들이 2023~2026년까지 제한된 엔비디아 AI 칩을 5.12억 달러 이상 계약했음.\n공개된 자료 조사 결과, 수백만 달러 상당의 AI 칩을 주문했음.",
+  "importance": 4
+ },
+ {
+  "ts": "2026-12-24 01:02",
+  "tag": "수주",
+  "title": "SpaceX-Nvidia deal signals AI power consolidation, risks: Big Technology's Kantrowitz",
+  "source": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdmUtdTZEQmxPMlJ2QjFKbzJZNHc2ZlM1OFFKWG9lbUtWTUxYempYa2ZuS3NtdjVMNmZ1QWlZWVZQRlc3NzlhcUJwbHBsdTFyallQRjBjY0hfZXFlc1g5N3k5Y2lFa3ZkMXYtcHBaYkR0LVdRRUQtdElLRjY5ZFAtMF9nZFg1UDF4WENuM3NHT1JZTUo4dVBrMkRLejFDeXFRWWN6U1FvR2dVQnVPcUZ6di1LcmVPZWI5N3F5VVZHcmt6b1U?oc=5",
+  "summary": "SpaceX와 Nvidia의 거래는 AI 분야의 힘이 통합되고 있음을 시사함.\n이는 AI 칩 제조, 클라우드 서비스 제공업체, AI 스타트업 간의 새로운 관계를 형성할 수 있음.\nAI 기술의 발전과 배포에 있어 잠재적인 위험과 이점을 모두 가짐.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-23 12:08",
   "tag": "수주",
   "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
@@ -699,24 +717,6 @@
   "source": "TechCrunch",
   "url": "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/",
   "summary": "엔비디아 젠슨 황 CEO에 대한 뉴스가 AI 산업 전체에 영향을 줄 수 있다는 분석임.\nAI 경제가 엔비디아에 크게 의존하고 있다는 점을 시사함.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-16 04:03",
-  "tag": "기타",
-  "title": "Jensen Huang discusses comeback as Nvidia CEO with allies",
-  "source": "Financial Times",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWElqY2Q5cFBEQ1UtUklpRjRlZlVPLXBPSzNVcThPUTk2QktDc25fS1NlaWdrSURWdFFETlVxWnpNOWIyT1c1cGxwNXE0YTNoR1BOVVJMbHBRZy1kWWh2ZXRvdUh2Y2JMcEh5bDFnLWlrYnNFWDNFel9YVi1UbThMUmNnYzQ?oc=5",
-  "summary": "엔비디아 CEO 젠슨 황이 동료들과 복귀에 대해 논했음.\n그의 리더십과 회사의 향후 방향성에 대한 중요한 발언으로 해석됨.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-15 23:18",
-  "tag": "기타",
-  "title": "Potential Jensen Huang Comeback Threatens To Derail Rumored Anthropic Push Against Open-Source AI, As NVIDIA Board Urged Not To Rush Permanent CEO Replacement",
-  "source": "Wccftech",
-  "url": "https://wccftech.com/potential-jensen-huang-comeback-threatens-rumored-anthropic-push-against-open-source-ai/",
-  "summary": "엔비디아 주요 주주들이 창업자 젠슨 황의 복귀 가능성을 열어두려는 움직임이 있음.\n만약 복귀한다면, 앤스로픽 같은 폐쇄형 AI 기업들이 오픈소스 AI 생태계를 약화시키려는 시도를 무산시킬 수 있다고 함.\n현재 임시 CEO인 코렛 크레스의 영구 CEO 교체 결정이 만장일치로 이뤄지지 않을 수 있다고 함.",
   "importance": 4
  }
 ]
