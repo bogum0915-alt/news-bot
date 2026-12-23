@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-23 12:08",
+  "tag": "수주",
+  "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+  "summary": "인텔이 중국 AI 칩 시장에서 상당한 수주를 확보했음.\n이는 엔비디아가 어려움을 겪는 상황에서 나온 결과임.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-23 03:47",
   "tag": "규제",
   "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
@@ -708,15 +717,6 @@
   "source": "Wccftech",
   "url": "https://wccftech.com/potential-jensen-huang-comeback-threatens-rumored-anthropic-push-against-open-source-ai/",
   "summary": "엔비디아 주요 주주들이 창업자 젠슨 황의 복귀 가능성을 열어두려는 움직임이 있음.\n만약 복귀한다면, 앤스로픽 같은 폐쇄형 AI 기업들이 오픈소스 AI 생태계를 약화시키려는 시도를 무산시킬 수 있다고 함.\n현재 임시 CEO인 코렛 크레스의 영구 CEO 교체 결정이 만장일치로 이뤄지지 않을 수 있다고 함.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-15 04:58",
-  "tag": "수주",
-  "title": "Elon Musk Praises Jensen Huang’s Reliability On Compute Deliveries, “Without Jensen, At Least Some Of Those Critical Deals Will Be Lost”",
-  "source": "Wccftech",
-  "url": "https://wccftech.com/elon-musk-warns-nvidia-lose-critical-supply-deals-without-jensen-huang/",
-  "summary": "일론 머스크가 젠슨 황의 컴퓨팅 칩 공급 능력에 찬사를 보냈음.\n젠슨 황 없이는 중요한 계약들이 성사되지 못했을 것이라 언급했음.\n하지만 황의 갑작스러운 사임으로 NVIDIA가 공급망 계약을 잃을 위험도 있다고 경고했음.",
   "importance": 4
  }
 ]
