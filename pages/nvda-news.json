@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-25 06:30",
+  "tag": "규제",
+  "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+  "source": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+  "summary": "미국 정부의 AI 칩 수출 규제로 엔비디아 칩 재고가 급증했음. 중국 수출길이 막히며 리셀러와 브로커들이 영향을 받고 있음.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-24 10:04",
   "tag": "규제",
   "title": "Is this the end for Nvidia in China?",
@@ -708,15 +717,6 @@
   "source": "Bloomberg",
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbFZxVFh3T0hqYnIySTZ0RzRNR0FWN3FkNWxMN2NTbDI5RjlNLUo4Z05mZFEwbzR2YW52bGdzdTZjWEJEM2JvQ01Bd2ZrYXNBa0E2c1Z3SWJSQ1ZIdVZXSEJyTXo3SXVFMXZRZEFSM0xSMHJoSDJPWG9qX2xIeHpLYThFWURtaFRwVC1OU2dKUUR1Wmd5ZnhYQ21FZ3l1N2RuSzJ5cmpQSmpPQUV5S29aUngtUjB6QQ?oc=5",
   "summary": "엔비디아 CEO 젠슨 황의 보고서가.\n주가 반등 가능성을 점치고 있음.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-16 07:54",
-  "tag": "규제",
-  "title": "Nvidia Fallout Looms Over Trump-Xi Meeting",
-  "source": "The New York Times",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUnBicm1Jcmo3Ukx0dXNldVp4TmRXbkpvN0JIV2NaWE9VaFB5RGxqLTU1WFV2MGpSTXlzZ3A0ZHlZdG5pcHVjaWxJQl9idVJfSUZFVUp1RWJzTGphUzNDc0Z0S0xrNkFwdlZqbWl3dFRPM2MwYmdIVGpKVVhTR2wxT1AzVWlSUQ?oc=5",
-  "summary": "트럼프-시진핑 회담에서 엔비디아 관련 논의가 있을 수 있다는 전망 나옴.\n미국 정부의 대중국 AI 칩 수출 통제 강화 가능성이 제기됨.",
   "importance": 4
  }
 ]
