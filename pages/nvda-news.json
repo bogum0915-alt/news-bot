@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-24 10:04",
+  "tag": "규제",
+  "title": "Is this the end for Nvidia in China?",
+  "source": "Financial Times",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUXM1N2Y3WmRhMHgzeGs2YzdtTUZqN2lYazNqaEZiLW9HOFRhVnhXRzdtSHBEWlZNdzhUYzdmOGtRZ0FOajBHVll5aEFUbmpVb0pTZzZFYlUyMG13eFljdDdERVhUU2xvV25kdGR3MlFFbXVNaVFEbk4tOVpxVVlPWkRUQlE?oc=5",
+  "summary": "미국 정부의 대중국 수출 통제 강화로 엔비디아가 중국 시장에서 어려움을 겪을 수 있다는 분석이 나옴.\n기존 최고 성능 칩 판매가 막히면서 중국 시장에서의 입지가 흔들릴 가능성이 제기됨.",
+  "importance": 5
+ },
+ {
   "ts": "2026-12-24 01:40",
   "tag": "수주",
   "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
@@ -708,15 +717,6 @@
   "source": "The New York Times",
   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUnBicm1Jcmo3Ukx0dXNldVp4TmRXbkpvN0JIV2NaWE9VaFB5RGxqLTU1WFV2MGpSTXlzZ3A0ZHlZdG5pcHVjaWxJQl9idVJfSUZFVUp1RWJzTGphUzNDc0Z0S0xrNkFwdlZqbWl3dFRPM2MwYmdIVGpKVVhTR2wxT1AzVWlSUQ?oc=5",
   "summary": "트럼프-시진핑 회담에서 엔비디아 관련 논의가 있을 수 있다는 전망 나옴.\n미국 정부의 대중국 AI 칩 수출 통제 강화 가능성이 제기됨.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-16 06:56",
-  "tag": "기타",
-  "title": "Is bad news for Jensen Huang also bad news for the AI industry?",
-  "source": "TechCrunch",
-  "url": "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/",
-  "summary": "엔비디아 젠슨 황 CEO에 대한 뉴스가 AI 산업 전체에 영향을 줄 수 있다는 분석임.\nAI 경제가 엔비디아에 크게 의존하고 있다는 점을 시사함.",
   "importance": 4
  }
 ]
