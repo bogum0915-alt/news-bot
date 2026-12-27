@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-27 23:00",
+  "tag": "제품",
+  "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
+  "source": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+  "summary": "Nvidia가 AI 모델 회사로 전환하려는 계획임.\nAI 칩을 임대하며 AWS, OpenAI 등과 경쟁할 예정임.\n장기적인 반복 수익 창출을 목표로 하고 있음.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-25 06:30",
   "tag": "규제",
   "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
@@ -708,15 +717,6 @@
   "source": "WSJ",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdXRsejdndmRqaEQtdlRCZE1mc19mWVdObHdta0hXcHBSbVo1N09pa3NHT1VpbVFoSjBjYnd4S1VaZDR5WVdnQVdOOGl3X2pFdHVOT01VQnBfVXVyLWV0dGFGbEtsYk1XaTNmMHdrTGhUM0pSTHhnTlhqVGVneUl2bnNDV1ZtdFFHZExBenBGa05DdWZRZTBPYzUtMXpORDU4M2dKVg?oc=5",
   "summary": "Nvidia의 AI 경제에 대한 무한한 지출 시대가 끝나갈 수 있음을 시사함.\nAI 칩 수요 증가세가 둔화될 가능성을 언급했음.",
-  "importance": 4
- },
- {
-  "ts": "2026-11-16 10:36",
-  "tag": "실적",
-  "title": "Jensen Huang Comeback Report Primes Nvidia Shares for a Bounce",
-  "source": "Bloomberg",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbFZxVFh3T0hqYnIySTZ0RzRNR0FWN3FkNWxMN2NTbDI5RjlNLUo4Z05mZFEwbzR2YW52bGdzdTZjWEJEM2JvQ01Bd2ZrYXNBa0E2c1Z3SWJSQ1ZIdVZXSEJyTXo3SXVFMXZRZEFSM0xSMHJoSDJPWG9qX2xIeHpLYThFWURtaFRwVC1OU2dKUUR1Wmd5ZnhYQ21FZ3l1N2RuSzJ5cmpQSmpPQUV5S29aUngtUjB6QQ?oc=5",
-  "summary": "엔비디아 CEO 젠슨 황의 보고서가.\n주가 반등 가능성을 점치고 있음.",
   "importance": 4
  }
 ]
