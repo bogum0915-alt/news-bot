@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2026-12-30 05:06",
+  "tag": "제품",
+  "title": "A 33x Efficiency Gain Without NVIDIA’s CUDA Chokehold: A New ‘GPNPU’ Hybrid AI Chip Cuts Memory Traffic By 99.6% Using OpenCL",
+  "source": "Wccftech",
+  "url": "https://wccftech.com/a-33x-efficiency-gain-without-nvidias-cuda-chokehold-a-new-gpnpu-hybrid-ai-chip-cuts-memory-traffic-by-99-6-using-opencl/",
+  "summary": "한국 팹리스 3사(HyperVisualAI, SiliconArts, Neowine)가 NVIDIA CUDA에 대항할.\n\nGPNPU 칩으로 엣지 AI 워크로드 공략, OpenCL 기반.\n\nSRAM 기반 DFC 탑재로 메모리 트래픽 99.6% 감소, 효율 33배 향상.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-27 23:00",
   "tag": "제품",
   "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
@@ -709,14 +718,5 @@
   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-amassed-usd530-billion-in-financial-guarantees-to-corner-the-ai-market-supply-commitments-rose-by-nearly-a-quarter-of-a-trillion-dollars-in-a-single-quarter",
   "summary": "Nvidia가 AI 시장 장악을 위해\n5,300억 달러의 재정적 보증을 확보했음.\n단일 분기에 공급 계약이 2,500억 달러 급증했음.",
   "importance": 5
- },
- {
-  "ts": "2026-11-16 11:21",
-  "tag": "실적",
-  "title": "Nvidia’s Days as an Open Checkbook for the AI Economy Are Numbered",
-  "source": "WSJ",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdXRsejdndmRqaEQtdlRCZE1mc19mWVdObHdta0hXcHBSbVo1N09pa3NHT1VpbVFoSjBjYnd4S1VaZDR5WVdnQVdOOGl3X2pFdHVOT01VQnBfVXVyLWV0dGFGbEtsYk1XaTNmMHdrTGhUM0pSTHhnTlhqVGVneUl2bnNDV1ZtdFFHZExBenBGa05DdWZRZTBPYzUtMXpORDU4M2dKVg?oc=5",
-  "summary": "Nvidia의 AI 경제에 대한 무한한 지출 시대가 끝나갈 수 있음을 시사함.\nAI 칩 수요 증가세가 둔화될 가능성을 언급했음.",
-  "importance": 4
  }
 ]
