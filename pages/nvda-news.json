@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2027-01-02 03:22",
+  "tag": "제품",
+  "title": "SpaceX Says Grok 5.0 Saturated Its Rocket Guidance Test Suite After Training On 220,000 NVIDIA GPUs In Just 11 Days",
+  "source": "Wccftech",
+  "url": "https://wccftech.com/spacex-says-grok-5-0-saturated-its-rocket-guidance-test-suite-after-training-on-220000-nvidia-gpus-in-just-11-days/",
+  "summary": "SpaceX, Grok 5.0 AI 모델 개발 완료. \nNVIDIA GPU 22만개 사용, 11일 만에 훈련 마쳤음.\n로켓 항법 문제 해결 능력 대폭 향상됨.",
+  "importance": 4
+ },
+ {
   "ts": "2026-12-30 05:06",
   "tag": "제품",
   "title": "A 33x Efficiency Gain Without NVIDIA’s CUDA Chokehold: A New ‘GPNPU’ Hybrid AI Chip Cuts Memory Traffic By 99.6% Using OpenCL",
@@ -709,14 +718,5 @@
   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd2JkdDdXVFVDWWplOU5DRUtSZ0tQS25DanRfRl92ZUU5WVNDQnBwUUhhM3RRdDRSdEdISTNwa002U05EdkRlSlFXNE1PZ1RSVElZUjU5ZnRvT2RqQjZjaVRidXJRQ2dtb3FuRG9GQ0hrMm1ialRwSkN3U0VLTkZoNUhpUTYwakJUUUlOR0FMWWVMdUI0MUlkdVdYdUZOYzc5YVNtYk5wMjlHYlRKaG1RUWNOMGtnM1dCZEJpUEw4cThSc1Js?oc=5",
   "summary": "Nvidia의 AI 금융 사업은 CEO 황이 없어도 유지될 수 있으나,\n리스크 감수성은 낮아질 가능성이 있음.",
   "importance": 4
- },
- {
-  "ts": "2026-11-16 20:00",
-  "tag": "수주",
-  "title": "Nvidia amassed $530 billion in financial guarantees to corner the AI market —  supply commitments rose by nearly a quarter of a trillion dollars in a single quarter",
-  "source": "Tom's Hardware",
-  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-amassed-usd530-billion-in-financial-guarantees-to-corner-the-ai-market-supply-commitments-rose-by-nearly-a-quarter-of-a-trillion-dollars-in-a-single-quarter",
-  "summary": "Nvidia가 AI 시장 장악을 위해\n5,300억 달러의 재정적 보증을 확보했음.\n단일 분기에 공급 계약이 2,500억 달러 급증했음.",
-  "importance": 5
  }
 ]
