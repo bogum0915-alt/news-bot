@@ -1,5 +1,14 @@
 [
  {
+  "ts": "2027-01-02 14:49",
+  "tag": "규제",
+  "title": "US restricts China's access to AI chips following Nvidia scandal",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+  "summary": "미국이 엔비디아 스캔들 후 중국의 AI 칩 접근을 제한함.\n이는 AI 칩 공급망에 큰 영향을 줄 수 있는 중대한 규제임.",
+  "importance": 5
+ },
+ {
   "ts": "2027-01-02 03:22",
   "tag": "제품",
   "title": "SpaceX Says Grok 5.0 Saturated Its Rocket Guidance Test Suite After Training On 220,000 NVIDIA GPUs In Just 11 Days",
@@ -709,14 +718,5 @@
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaXhhSVphOVEtNXVqU24ySnNTdTdRbzFpQ3hQc2k0dzJuZndjVW4yNGlDQWFpRWRXR1ZWQnJ1U0gwcmdnZkpPb2hMaGhfbmhmMG55UGd0QzctQy00RUF6aThiRHAzSC0zVWFFdkJ4RFpjNGhSWkVCYVBjY2FKRGFDcUJrZTdGa2NDODhiYkh1NGE0czRCNmVpMmQ3RER4WlBYTjBRdHFaUmVQTTIya2V2Ri00Wng?oc=5",
   "summary": "엔비디아가 창업자 겸 CEO인 젠슨 황의 퇴진 이후 국가 안보 위원회를 설립했음.\n이는 AI 칩 기술의 민감성과 중요성을 반영함.",
   "importance": 5
- },
- {
-  "ts": "2026-11-16 20:07",
-  "tag": "기타",
-  "title": "Nvidia's AI financing machine may survive Huang, but with less risk appetite",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd2JkdDdXVFVDWWplOU5DRUtSZ0tQS25DanRfRl92ZUU5WVNDQnBwUUhhM3RRdDRSdEdISTNwa002U05EdkRlSlFXNE1PZ1RSVElZUjU5ZnRvT2RqQjZjaVRidXJRQ2dtb3FuRG9GQ0hrMm1ialRwSkN3U0VLTkZoNUhpUTYwakJUUUlOR0FMWWVMdUI0MUlkdVdYdUZOYzc5YVNtYk5wMjlHYlRKaG1RUWNOMGtnM1dCZEJpUEw4cThSc1Js?oc=5",
-  "summary": "Nvidia의 AI 금융 사업은 CEO 황이 없어도 유지될 수 있으나,\n리스크 감수성은 낮아질 가능성이 있음.",
-  "importance": 4
  }
 ]
